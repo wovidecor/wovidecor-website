@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/can-ho-lamer-2-2pn-vom-hong-dao/#du-an", "name": "Căn hộ Lamer 2 · 2PN tường vòm hồng đào, giường tầng cho bé", "description": "Căn hộ 2 phòng ngủ tại Lamer 2, Quy Nhơn được Wovi Decor thiết kế và thi công với gam trắng, hồng đào, xám nhạt và gỗ sáng. Phòng khách liền góc ăn và bếp: sofa xám dáng chữ L đặt cạnh mảng tường sơn vòm màu hồng đào và bàn phụ tròn chân gỗ. Góc ăn có bàn gỗ tự nhiên, ghế khung gỗ uốn cong bọc nỉ xám, đèn thả treo dưới khung gỗ ô vuông và mảng ốp lam trắng. Bếp dùng tủ trắng phẳng, mặt đá tối màu. Phòng của bé có giường tầng với lan can hình mái nhà, đầu giường nan gỗ, bàn học mặt gỗ bo cong liền tủ áo vân sồi tay nắm bán nguyệt, kệ treo trên tường hồng. Phòng ngủ chính có giường hộc kéo, đầu giường kèm ô kệ mở và rèm roman viền lượn sóng.", "url": "https://wovidecor.vn/du-an/can-ho-lamer-2-2pn-vom-hong-dao/", "image": ["https://wovidecor.vn/img/g/lamer2-2pn-b-001.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-b-002.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-b-003.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-b-004.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-b-005.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-b-006.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}, "about": {"@type": "ApartmentComplex", "name": "Chung cư Lamer 2"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Chung cư Lamer 2", "item": "https://wovidecor.vn/du-an/can-ho-lamer-2/"}, {"@type": "ListItem", "position": 4, "name": "Lamer 2 · Căn 2PN tường vòm hồng đào, giường tầng cho bé"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -288,7 +297,7 @@ footer .logo{width:170px;margin-bottom:14px}
 <div class="pj-body"><p class="pj-facts">Căn hộ · 2PN · Ván An Cường</p><h3><a href="../../du-an/can-ho-lamer-2-2pn-van-an-cuong/">Lamer 2 · Căn 2PN ván An Cường, bếp gạch vàng kem</a></h3><p class="pj-desc">Ván An Cường vân sồi, cánh shaker trắng và bếp gạch vàng kem bo góc.</p></div>
 </article>
 <article class="pj" data-type="can-ho" id="lamer2-2pn-d">
-<a class="pj-media" href="../../du-an/can-ho-lamer-2-2pn/" aria-label="Xem dự án Lamer 2 · Căn 2PN"><img src="../../img/g/lamer2-2pn-d-001.jpg" alt="Phòng khách nhìn về kệ tivi gỗ sồi mặt trắng bo tròn" width="960" height="639" loading="lazy"><span class="cnt">59 ảnh</span></a>
+<a class="pj-media" href="../../du-an/can-ho-lamer-2-2pn/" aria-label="Xem dự án Lamer 2 · Căn 2PN"><img src="../../img/g/lamer2-2pn-d-001.jpg" alt="Phòng khách nhìn về kệ tivi gỗ sồi mặt trắng bo tròn" width="960" height="639" loading="lazy"><span class="cnt">54 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Căn hộ · 2PN</p><h3><a href="../../du-an/can-ho-lamer-2-2pn/">Lamer 2 · Căn 2PN</a></h3><p class="pj-desc">Kệ tivi gỗ mặt trắng, thảm cói và ban công nhìn ra mặt nước, núi xa.</p></div>
 </article>
 </div><p class="more-link"><a class="btn-more" href="../../du-an/can-ho-lamer-2/">Xem tất cả</a></p></div></section>

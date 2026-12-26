@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/can-ho-ecolife-2pn-may-mint/#du-an", "name": "Căn hộ Ecolife · 2PN mây và mint", "description": "Căn hộ hai phòng ngủ tại chung cư Ecolife Quy Nhơn do Wovi Decor thiết kế và thi công nội thất. Bếp chữ I phối màu mint và gỗ nhìn thẳng ra bàn ăn tròn chân trắng với ghế Wishbone và đèn mây. Phòng khách đặt bàn trà gỗ mặt kính, bình mây cắm hoa khô. Phòng ngủ dùng đầu giường mây, tranh vòm và đĩa mây treo tường. Tông màu nhẹ và vật liệu tự nhiên tạo nên một căn hộ ấm cúng cho gia đình trẻ.", "url": "https://wovidecor.vn/du-an/can-ho-ecolife-2pn-may-mint/", "image": ["https://wovidecor.vn/img/g/ecolife-2pn-b-001.jpg", "https://wovidecor.vn/img/g/ecolife-2pn-b-002.jpg", "https://wovidecor.vn/img/g/ecolife-2pn-b-003.jpg", "https://wovidecor.vn/img/g/ecolife-2pn-b-004.jpg", "https://wovidecor.vn/img/g/ecolife-2pn-b-005.jpg", "https://wovidecor.vn/img/g/ecolife-2pn-b-006.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}, "about": {"@type": "ApartmentComplex", "name": "Chung cư Ecolife"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Chung cư Ecolife", "item": "https://wovidecor.vn/du-an/can-ho-ecolife/"}, {"@type": "ListItem", "position": 4, "name": "Ecolife · Căn 2PN mây và mint"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -261,13 +270,12 @@ footer .logo{width:170px;margin-bottom:14px}
 <button type="button" aria-label="Phóng to ảnh 25"><img src="../../img/g/ecolife-2pn-b-025.jpg" alt="Phòng ngủ bục gỗ, đầu giường mây, đèn mây treo – Ecolife · Căn 2PN mây và mint" width="526" height="693" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 26"><img src="../../img/g/ecolife-2pn-b-026.jpg" alt="Phòng khách kệ tivi mây, vòm xanh mint, bàn ăn gỗ – Ecolife · Căn 2PN mây và mint" width="1100" height="644" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 27"><img src="../../img/g/ecolife-2pn-b-027.jpg" alt="Chậu rửa inox đôi, vòi cong, tủ bếp xanh mint mây – Ecolife · Căn 2PN mây và mint" width="526" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 28"><img src="../../img/g/ecolife-2pn-b-028.jpg" alt="Góc phòng bé: tranh kỳ lân, giỏ cây mặt gấu, bậc hồng – Ecolife · Căn 2PN mây và mint" width="443" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 29"><img src="../../img/g/ecolife-2pn-b-029.jpg" alt="Cận cảnh cỏ lau hồng trước rèm voan – Ecolife · Căn 2PN mây và mint" width="443" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 30"><img src="../../img/g/ecolife-2pn-b-030.jpg" alt="Phòng khách vòm mint, quạt trần, sofa kem, cửa ban công – Ecolife · Căn 2PN mây và mint" width="526" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 28"><img src="../../img/g/ecolife-2pn-b-029.jpg" alt="Cận cảnh cỏ lau hồng trước rèm voan – Ecolife · Căn 2PN mây và mint" width="443" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 29"><img src="../../img/g/ecolife-2pn-b-030.jpg" alt="Phòng khách vòm mint, quạt trần, sofa kem, cửa ban công – Ecolife · Căn 2PN mây và mint" width="526" height="693" loading="lazy"></button>
 </div></div>
 <section><div class="wrap"><h2>Căn hộ khác tại Ecolife</h2><div class="grid">
 <article class="pj" data-type="can-ho" id="ecolife-2pn">
-<a class="pj-media" href="../../du-an/can-ho-ecolife-2pn-xanh-mint-go-soi/" aria-label="Xem dự án Ecolife · Căn 2PN xanh mint và gỗ sồi"><img src="../../img/ecolife-2pn-1.jpg" alt="Phòng bé với giường tầng trắng ô cửa vòm và thang gỗ – Ecolife căn 2PN" width="1400" height="1050" loading="lazy"><span class="cnt">41 ảnh</span></a>
+<a class="pj-media" href="../../du-an/can-ho-ecolife-2pn-xanh-mint-go-soi/" aria-label="Xem dự án Ecolife · Căn 2PN xanh mint và gỗ sồi"><img src="../../img/ecolife-2pn-1.jpg" alt="Phòng bé với giường tầng trắng ô cửa vòm và thang gỗ – Ecolife căn 2PN" width="1400" height="1050" loading="lazy"><span class="cnt">40 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Căn hộ · 2PN</p><h3><a href="../../du-an/can-ho-ecolife-2pn-xanh-mint-go-soi/">Ecolife · Căn 2PN xanh mint và gỗ sồi</a></h3><p class="pj-desc">Xanh mint, trắng và gỗ sồi, phòng bé có giường tầng ô cửa vòm.</p></div>
 </article>
 </div><p class="more-link"><a class="btn-more" href="../../du-an/can-ho-ecolife/">Xem tất cả</a></p></div></section>

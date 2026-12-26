@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Thiết kế 3D", "item": "https://wovidecor.vn/thiet-ke-3d/"}, {"@type": "ListItem", "position": 3, "name": "Sailing"}]}, {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/" aria-current="page">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -231,9 +240,9 @@ footer .logo{width:170px;margin-bottom:14px}
 </header>
 <main id="top">
 <section class="subhead"><div class="wrap"><ol class="crumb"><li><a href="../../index.html">Trang chủ</a></li><li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li><li aria-current="page">Sailing</li></ol><p class="eyebrow">Phối cảnh 3D</p><h1>Thiết kế 3D căn hộ Sailing</h1><p class="lead">1 phương án thiết kế 3D của Wovi Decor cho căn hộ Sailing, mới nhất ở trên cùng. Đây là phối cảnh, chưa phải ảnh công trình hoàn thiện.</p></div></section><div class="wrap layout"><aside class="filter" aria-label="Lọc thiết kế 3D">
-<ul><li><a href="../../thiet-ke-3d/">Tất cả thiết kế <span>34</span></a></li></ul>
-<h2>Theo chung cư</h2><ul><li><a href="../../thiet-ke-3d/can-ho-lamer-2/">Lamer 2 <span>8</span></a></li><li><a href="../../thiet-ke-3d/can-ho-solrise/">Solrise <span>6</span></a></li><li><a href="../../thiet-ke-3d/can-ho-iec-long-van/">IEC Long Vân <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-marina-home/">Marina Home <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-anh-gia-lai/">Hoàng Anh Gia Lai <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-van-thu/">Hoàng Văn Thụ <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-sailing/" aria-current="page">Sailing <span>1</span></a></li></ul>
-<h2>Công trình khác</h2><ul><li><a href="../../thiet-ke-3d/nha-pho/">Nhà phố <span>11</span></a></li><li><a href="../../thiet-ke-3d/spa-workshop/">Spa, workshop <span>2</span></a></li></ul>
+<ul><li><a href="../../thiet-ke-3d/">Tất cả thiết kế <span>130</span></a></li></ul>
+<h2>Theo chung cư</h2><ul><li><a href="../../thiet-ke-3d/can-ho-lamer-2/">Lamer 2 <span>19</span></a></li><li><a href="../../thiet-ke-3d/can-ho-iec-long-van/">IEC Long Vân <span>7</span></a></li><li><a href="../../thiet-ke-3d/can-ho-solrise/">Solrise <span>6</span></a></li><li><a href="../../thiet-ke-3d/can-ho-an-phu-thinh/">An Phú Thịnh <span>5</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-anh-gia-lai/">Hoàng Anh Gia Lai <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-ecolife/">Ecolife <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-calla/">Calla <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-marina-home/">Marina Home <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-van-thu/">Hoàng Văn Thụ <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-sailing/" aria-current="page">Sailing <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-lamer-1/">Lamer 1 <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-flc-sea-tower/">FLC Sea Tower <span>1</span></a></li></ul>
+<h2>Công trình khác</h2><ul><li><a href="../../thiet-ke-3d/nha-pho/">Nhà phố, nhà ở <span>38</span></a></li><li><a href="../../thiet-ke-3d/ca-phe-nha-hang/">Cà phê, nhà hàng <span>20</span></a></li><li><a href="../../thiet-ke-3d/homestay/">Homestay <span>7</span></a></li><li><a href="../../thiet-ke-3d/cua-hang/">Cửa hàng <span>5</span></a></li><li><a href="../../thiet-ke-3d/spa-workshop/">Spa, làm đẹp, workshop <span>7</span></a></li><li><a href="../../thiet-ke-3d/can-ho-khac/">Căn hộ nơi khác <span>2</span></a></li></ul>
 </aside><div style="min-width:0"><section><div class="wrap"><div class="grid"><article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Sailing Wabisabi Home"><img src="../../thiet-ke-3d/sailing-wabisabi-home/01.jpg" alt="Phối cảnh 3D Sailing Wabisabi Home – Căn hộ 90m² · 3 phòng ngủ" width="1400" height="1400" loading="lazy"></button>
 <div class="pj-body"><p class="pj-facts">3D · Sailing · 01/2026</p><h3>Sailing Wabisabi Home</h3><p class="pj-desc">Căn hộ 90m² · 3 phòng ngủ</p></div></article></div></div></section></div></div><dialog class="viewer" id="vw" aria-label="Xem ảnh"><img id="vw-img" alt="">
 <div class="bar"><button type="button" id="vw-prev">‹ Trước</button><span id="vw-n"></span><button type="button" id="vw-next">Sau ›</button><button type="button" id="vw-x">Đóng ✕</button></div></dialog>

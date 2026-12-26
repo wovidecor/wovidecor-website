@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/can-ho-hoang-van-thu-2pn-vang-may-tre/#du-an", "name": "Căn hộ chung cư Hoàng Văn Thụ · 2PN vàng nắng và mây tre", "description": "Wovi Decor thiết kế và thi công nội thất căn hộ hai phòng ngủ tại chung cư Hoàng Văn Thụ. Tường vàng nắng phối trắng kem làm nền cho gỗ sồi sáng và mây đan. Phòng khách đặt sofa cong bọc nỉ kem trước mảng tường vòm trắng, kệ tivi uốn cong cánh mây trên chân trụ gỗ tiện tròn. Góc ăn có bàn gỗ, ghế song tiện và tủ kệ âm tường cánh kính vòm. Bếp hai dãy dùng tủ trên cánh mây, gạch trắng ốp dọc, mặt đá trắng và kệ treo khung sắt. Sảnh vào có tủ giày trắng soi rãnh và gương dáng lượn. Một phòng ngủ có hốc vòm vàng gắn kệ, bàn học hộc mây và tủ áo cánh mây kịch trần; phòng còn lại có vách đầu giường đan mây và bàn trang điểm viền cong.", "url": "https://wovidecor.vn/du-an/can-ho-hoang-van-thu-2pn-vang-may-tre/", "image": ["https://wovidecor.vn/img/g/cc-hoang-van-thu-2pn-a-001.jpg", "https://wovidecor.vn/img/g/cc-hoang-van-thu-2pn-a-002.jpg", "https://wovidecor.vn/img/g/cc-hoang-van-thu-2pn-a-003.jpg", "https://wovidecor.vn/img/g/cc-hoang-van-thu-2pn-a-004.jpg", "https://wovidecor.vn/img/g/cc-hoang-van-thu-2pn-a-005.jpg", "https://wovidecor.vn/img/g/cc-hoang-van-thu-2pn-a-006.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}, "about": {"@type": "ApartmentComplex", "name": "Chung cư Hoàng Văn Thụ"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Chung cư Hoàng Văn Thụ", "item": "https://wovidecor.vn/du-an/can-ho-hoang-van-thu/"}, {"@type": "ListItem", "position": 4, "name": "CC Hoàng Văn Thụ · Căn 2PN vàng nắng và mây tre"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -260,24 +269,23 @@ footer .logo{width:170px;margin-bottom:14px}
 <button type="button" aria-label="Phóng to ảnh 24"><img src="../../img/g/cc-hoang-van-thu-2pn-a-024.jpg" alt="Cận cảnh sofa xám đế gỗ, gối hoa xanh – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 25"><img src="../../img/g/cc-hoang-van-thu-2pn-a-025.jpg" alt="Cận cảnh tủ bếp gỗ bo cong, mặt đá trắng, lò vi sóng – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 26"><img src="../../img/g/cc-hoang-van-thu-2pn-a-026.jpg" alt="Phòng khách ăn, sofa xám, bàn trà hình tự do, tường vàng – căn hộ Hoàng Văn Thụ" width="1017" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 27"><img src="../../img/g/cc-hoang-van-thu-2pn-a-027.jpg" alt="Phòng khách ăn chính diện, mảng tường trắng bo cong, sofa xám – căn hộ Hoàng Văn Thụ" width="1017" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 28"><img src="../../img/g/cc-hoang-van-thu-2pn-a-028.jpg" alt="Cận cảnh ngăn kéo gỗ ô mây bán nguyệt – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 29"><img src="../../img/g/cc-hoang-van-thu-2pn-a-029.jpg" alt="Hốc vòm vàng, kệ gỗ giỏ cói, bình hoa hồng – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 30"><img src="../../img/g/cc-hoang-van-thu-2pn-a-030.jpg" alt="Bàn trang điểm gỗ bo góc, đôn nỉ xám, bình hoa – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 31"><img src="../../img/g/cc-hoang-van-thu-2pn-a-031.jpg" alt="Giường gỗ đầu giường ô mây, tường vàng, ga sọc xanh – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 32"><img src="../../img/g/cc-hoang-van-thu-2pn-a-032.jpg" alt="Phòng ngủ, bàn trang điểm gỗ, kệ uốn lượn, kệ treo ống sắt – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 33"><img src="../../img/g/cc-hoang-van-thu-2pn-a-033.jpg" alt="Cận cảnh đầu giường ô mây, gối xám, tường vàng – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 34"><img src="../../img/g/cc-hoang-van-thu-2pn-a-034.jpg" alt="Tab đầu giường gỗ, bình hoa hồng, nền ô mây – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 35"><img src="../../img/g/cc-hoang-van-thu-2pn-a-035.jpg" alt="Kệ treo gỗ ống sắt đen, giỏ cói, tủ ngăn kéo, rèm cầu vồng – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 36"><img src="../../img/g/cc-hoang-van-thu-2pn-a-036.jpg" alt="Bàn trang điểm gỗ, gương uốn lượn , kệ treo – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 27"><img src="../../img/g/cc-hoang-van-thu-2pn-a-028.jpg" alt="Cận cảnh ngăn kéo gỗ ô mây bán nguyệt – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 28"><img src="../../img/g/cc-hoang-van-thu-2pn-a-029.jpg" alt="Hốc vòm vàng, kệ gỗ giỏ cói, bình hoa hồng – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 29"><img src="../../img/g/cc-hoang-van-thu-2pn-a-030.jpg" alt="Bàn trang điểm gỗ bo góc, đôn nỉ xám, bình hoa – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 30"><img src="../../img/g/cc-hoang-van-thu-2pn-a-031.jpg" alt="Giường gỗ đầu giường ô mây, tường vàng, ga sọc xanh – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 31"><img src="../../img/g/cc-hoang-van-thu-2pn-a-032.jpg" alt="Phòng ngủ, bàn trang điểm gỗ, kệ uốn lượn, kệ treo ống sắt – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 32"><img src="../../img/g/cc-hoang-van-thu-2pn-a-033.jpg" alt="Cận cảnh đầu giường ô mây, gối xám, tường vàng – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 33"><img src="../../img/g/cc-hoang-van-thu-2pn-a-034.jpg" alt="Tab đầu giường gỗ, bình hoa hồng, nền ô mây – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 34"><img src="../../img/g/cc-hoang-van-thu-2pn-a-035.jpg" alt="Kệ treo gỗ ống sắt đen, giỏ cói, tủ ngăn kéo, rèm cầu vồng – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 35"><img src="../../img/g/cc-hoang-van-thu-2pn-a-036.jpg" alt="Bàn trang điểm gỗ, gương uốn lượn , kệ treo – căn hộ Hoàng Văn Thụ" width="525" height="693" loading="lazy"></button>
 </div></div>
 <section><div class="wrap"><h2>Căn hộ khác tại Hoàng Văn Thụ</h2><div class="grid">
 <article class="pj" data-type="can-ho" id="hoang-van-thu-2pn-b">
-<a class="pj-media" href="../../du-an/can-ho-hoang-van-thu-2pn-go-oc-cho/" aria-label="Xem dự án Hoàng Văn Thụ · Căn 2PN xanh lá và gỗ óc chó"><img src="../../img/g/hoang-van-thu-2pn-b-020.jpg" alt="Giường gỗ, đầu giường bọc nệm và bàn trang điểm gương lượn" width="1100" height="733" loading="lazy"><span class="cnt">73 ảnh</span></a>
+<a class="pj-media" href="../../du-an/can-ho-hoang-van-thu-2pn-go-oc-cho/" aria-label="Xem dự án Hoàng Văn Thụ · Căn 2PN xanh lá và gỗ óc chó"><img src="../../img/g/hoang-van-thu-2pn-b-020.jpg" alt="Giường gỗ, đầu giường bọc nệm và bàn trang điểm gương lượn" width="1100" height="733" loading="lazy"><span class="cnt">72 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Căn hộ · 2PN</p><h3><a href="../../du-an/can-ho-hoang-van-thu-2pn-go-oc-cho/">Hoàng Văn Thụ · Căn 2PN xanh lá và gỗ óc chó</a></h3><p class="pj-desc">Tủ trắng không tay nắm, gỗ óc chó và đảo bếp ốp gạch xanh lá.</p></div>
 </article>
 <article class="pj" data-type="can-ho" id="hoang-van-thu-2pn-c">
-<a class="pj-media" href="../../du-an/can-ho-hoang-van-thu-2pn-xanh-duong/" aria-label="Xem dự án CC Hoàng Văn Thụ · Căn 2PN xanh dương"><img src="../../img/g/hoang-van-thu-2pn-c-003.jpg" alt="Bàn trà trắng mặt gỗ, kệ TV trắng, tường xanh dương – CC Hoàng Văn Thụ · Căn 2PN xanh dương" width="591" height="693" loading="lazy"><span class="cnt">27 ảnh</span></a>
+<a class="pj-media" href="../../du-an/can-ho-hoang-van-thu-2pn-xanh-duong/" aria-label="Xem dự án CC Hoàng Văn Thụ · Căn 2PN xanh dương"><img src="../../img/g/hoang-van-thu-2pn-c-003.jpg" alt="Bàn trà trắng mặt gỗ, kệ TV trắng, tường xanh dương – CC Hoàng Văn Thụ · Căn 2PN xanh dương" width="591" height="693" loading="lazy"><span class="cnt">26 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Căn hộ · 2PN · Chung cư</p><h3><a href="../../du-an/can-ho-hoang-van-thu-2pn-xanh-duong/">CC Hoàng Văn Thụ · Căn 2PN xanh dương</a></h3><p class="pj-desc">Căn hộ hai phòng ngủ tông xanh dương, kệ tivi trắng, bàn ăn gỗ và đèn chùm đồng.</p></div>
 </article>
 </div><p class="more-link"><a class="btn-more" href="../../du-an/can-ho-hoang-van-thu/">Xem tất cả</a></p></div></section>

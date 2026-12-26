@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/can-ho-flc-sea-tower-quy-nhon-color-block/#du-an", "name": "Căn hộ FLC Sea Tower · Color Block", "description": "Căn hộ phong cách color block tại FLC Sea Tower Quy Nhơn do Wovi Decor thiết kế và thi công nội thất. Những mảng màu cam và xanh được phối rõ ràng: sofa cam xanh với gối houndstooth, đầu giường lam xanh, bàn trang điểm gương vòm có đèn LED trên nền tường cam. Bếp dùng mặt đá đen, gạch mosaic, tủ gỗ sáng và chậu rửa đôi. Phòng tắm có kệ gỗ treo và gương. Màu sắc mạnh nhưng có chủ đích, giúp căn hộ vui mắt mà không rối.", "url": "https://wovidecor.vn/du-an/can-ho-flc-sea-tower-quy-nhon-color-block/", "image": ["https://wovidecor.vn/img/g/flc-color-block-001.jpg", "https://wovidecor.vn/img/g/flc-color-block-002.jpg", "https://wovidecor.vn/img/g/flc-color-block-003.jpg", "https://wovidecor.vn/img/g/flc-color-block-004.jpg", "https://wovidecor.vn/img/g/flc-color-block-005.jpg", "https://wovidecor.vn/img/g/flc-color-block-006.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}, "about": {"@type": "ApartmentComplex", "name": "Chung cư FLC Sea Tower"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Chung cư FLC Sea Tower", "item": "https://wovidecor.vn/du-an/can-ho-flc-sea-tower/"}, {"@type": "ListItem", "position": 4, "name": "FLC Sea Tower · Căn hộ Color Block"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>

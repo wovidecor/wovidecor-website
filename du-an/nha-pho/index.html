@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nhà Trần Thị Kỷ", "url": "https://wovidecor.vn/du-an/nha-pho-tran-thi-ky/"}, {"@type": "ListItem", "position": 2, "name": "Nhà phố Tây Sơn", "url": "https://wovidecor.vn/du-an/nha-pho-tay-son/"}, {"@type": "ListItem", "position": 3, "name": "Nhà Ngô Thời Nhiệm", "url": "https://wovidecor.vn/du-an/nha-pho-ngo-thoi-nhiem/"}, {"@type": "ListItem", "position": 4, "name": "Nhà phố APT · Tầng 1 hai phòng ngủ", "url": "https://wovidecor.vn/du-an/nha-pho-apt-tang-1/"}, {"@type": "ListItem", "position": 5, "name": "Nhà phố Phù Cát", "url": "https://wovidecor.vn/du-an/nha-pho-phu-cat/"}, {"@type": "ListItem", "position": 6, "name": "Nhà phố 40m²", "url": "https://wovidecor.vn/du-an/nha-pho-40m2/"}, {"@type": "ListItem", "position": 7, "name": "Nhà Thành Thái", "url": "https://wovidecor.vn/du-an/nha-pho-thanh-thai/"}, {"@type": "ListItem", "position": 8, "name": "Nhà phố Long Vân", "url": "https://wovidecor.vn/du-an/nha-pho-long-van/"}, {"@type": "ListItem", "position": 9, "name": "Nhà Phước Hải – Nha Trang", "url": "https://wovidecor.vn/du-an/nha-pho-phuoc-hai-nha-trang/"}, {"@type": "ListItem", "position": 10, "name": "Nhà Ngô Đình Chính", "url": "https://wovidecor.vn/du-an/nha-pho-ngo-dinh-chinh/"}, {"@type": "ListItem", "position": 11, "name": "Nhà phố Quy Nhơn · Vàng và navy", "url": "https://wovidecor.vn/du-an/nha-pho-quy-nhon-vang-navy/"}, {"@type": "ListItem", "position": 12, "name": "Villa Indochine · Sông Cầu", "url": "https://wovidecor.vn/du-an/biet-thu-indochine-song-cau/"}, {"@type": "ListItem", "position": 13, "name": "Phòng ngủ master gia đình", "url": "https://wovidecor.vn/du-an/phong-ngu-master-gia-dinh/"}, {"@type": "ListItem", "position": 14, "name": "Văn phòng Gia Thịnh", "url": "https://wovidecor.vn/du-an/van-phong-gia-thinh/"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Nhà phố, biệt thự, văn phòng"}]}, {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -245,7 +254,7 @@ footer .logo{width:170px;margin-bottom:14px}
 <div class="pj-body"><p class="pj-facts">Nhà phố · 1PN</p><h3><a href="../../du-an/nha-pho-tay-son/">Nhà phố Tây Sơn</a></h3><p class="pj-desc">Gỗ tần bì xuyên suốt, kệ tivi uốn cong thành tủ cánh mây.</p></div>
 </article>
 <article class="pj" data-type="nha-pho" id="nha-ngo-thoi-nhiem-2pn">
-<a class="pj-media" href="../../du-an/nha-pho-ngo-thoi-nhiem/" aria-label="Xem dự án Nhà Ngô Thời Nhiệm"><img src="../../img/nha-ngo-thoi-nhiem-2pn-1.jpg" alt="Phòng ngủ với tủ áo trắng, bàn nổi và bàn cửa sổ – Nhà Ngô Thời Nhiệm" width="1400" height="933" loading="lazy"><span class="cnt">60 ảnh</span></a>
+<a class="pj-media" href="../../du-an/nha-pho-ngo-thoi-nhiem/" aria-label="Xem dự án Nhà Ngô Thời Nhiệm"><img src="../../img/nha-ngo-thoi-nhiem-2pn-1.jpg" alt="Phòng ngủ với tủ áo trắng, bàn nổi và bàn cửa sổ – Nhà Ngô Thời Nhiệm" width="1400" height="933" loading="lazy"><span class="cnt">57 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Nhà phố · 2PN</p><h3><a href="../../du-an/nha-pho-ngo-thoi-nhiem/">Nhà Ngô Thời Nhiệm</a></h3><p class="pj-desc">Gác ngủ gỗ tận dụng chiều cao, bên dưới là giường có hộc kéo.</p></div>
 </article>
 <article class="pj" data-type="nha-pho" id="nha-pho-apt-tang1-2pn">
@@ -261,7 +270,7 @@ footer .logo{width:170px;margin-bottom:14px}
 <div class="pj-body"><p class="pj-facts">Nhà phố · 40m²</p><h3><a href="../../du-an/nha-pho-40m2/">Nhà phố 40m²</a></h3><p class="pj-desc">Cầu thang hở dầm thép đen và tường gạch thông gió để lấy sáng trên 40m².</p></div>
 </article>
 <article class="pj" data-type="nha-pho" id="nha-thanh-thai">
-<a class="pj-media" href="../../du-an/nha-pho-thanh-thai/" aria-label="Xem dự án Nhà Thành Thái"><img src="../../img/nha-thanh-thai-1.jpg" alt="Bếp gỗ sồi cánh kính sọc, gạch mosaic xanh rêu – Nhà Thành Thái" width="933" height="1400" loading="lazy"><span class="cnt">22 ảnh</span></a>
+<a class="pj-media" href="../../du-an/nha-pho-thanh-thai/" aria-label="Xem dự án Nhà Thành Thái"><img src="../../img/nha-thanh-thai-1.jpg" alt="Bếp gỗ sồi cánh kính sọc, gạch mosaic xanh rêu – Nhà Thành Thái" width="933" height="1400" loading="lazy"><span class="cnt">21 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Nhà phố</p><h3><a href="../../du-an/nha-pho-thanh-thai/">Nhà Thành Thái</a></h3><p class="pj-desc">Góc trà với thân gỗ lũa xuyên kệ và ô cửa tròn nhìn ra cầu thang.</p></div>
 </article>
 <article class="pj" data-type="nha-pho" id="nha-pho-long-van-3pn">

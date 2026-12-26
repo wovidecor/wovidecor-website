@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/can-ho-hoang-van-thu-2pn-go-oc-cho/#du-an", "name": "Căn hộ Hoàng Văn Thụ · 2PN xanh lá và gỗ óc chó", "description": "Wovi Decor thiết kế và thi công nội thất cho căn nhà hai phòng ngủ ở Hoàng Văn Thụ, phối trắng, vân gỗ nâu trầm và xanh lá non. Tầng trệt gom bếp, đảo bếp và bàn ăn thành một khối liền mạch. Bếp chữ L có tủ trên trắng kịch trần, tủ dưới vân gỗ, mặt đá trắng và gạch thẻ xanh ốp so le. Đảo bếp ốp gạch xanh trắng nối với bàn ăn gỗ đầu bo tròn trên chân trụ soi rãnh. Gầm cầu thang được tận dụng làm tủ lạnh âm tủ, kệ kéo và tủ kính có đèn. Phòng ngủ chính có tủ áo trắng kịch trần, tủ đầu giường khoét vòm và bàn trang điểm gương dáng lượn. Phòng của bé có giường bục hộc kéo, bàn học chữ L chân điểm cầu gỗ và kệ treo khung ống trắng.", "url": "https://wovidecor.vn/du-an/can-ho-hoang-van-thu-2pn-go-oc-cho/", "image": ["https://wovidecor.vn/img/g/hoang-van-thu-2pn-b-020.jpg", "https://wovidecor.vn/img/g/hoang-van-thu-2pn-b-005.jpg", "https://wovidecor.vn/img/g/hoang-van-thu-2pn-b-001.jpg", "https://wovidecor.vn/img/g/hoang-van-thu-2pn-b-002.jpg", "https://wovidecor.vn/img/g/hoang-van-thu-2pn-b-003.jpg", "https://wovidecor.vn/img/g/hoang-van-thu-2pn-b-004.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}, "about": {"@type": "ApartmentComplex", "name": "Chung cư Hoàng Văn Thụ"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Chung cư Hoàng Văn Thụ", "item": "https://wovidecor.vn/du-an/can-ho-hoang-van-thu/"}, {"@type": "ListItem", "position": 4, "name": "Hoàng Văn Thụ · Căn 2PN xanh lá và gỗ óc chó"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -271,50 +280,49 @@ footer .logo{width:170px;margin-bottom:14px}
 <button type="button" aria-label="Phóng to ảnh 35"><img src="../../img/g/hoang-van-thu-2pn-b-035.jpg" alt="Đảo bếp ốp gạch xanh trắng nối liền bàn ăn gỗ" width="733" height="1100" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 36"><img src="../../img/g/hoang-van-thu-2pn-b-036.jpg" alt="Bếp chữ L gạch xanh lá, kệ mở đèn LED, mặt đá trắng" width="1100" height="733" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 37"><img src="../../img/g/hoang-van-thu-2pn-b-037.jpg" alt="Hốc vòm tủ đầu giường trắng, mảng gỗ ổ cắm" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 38"><img src="../../img/g/hoang-van-thu-2pn-b-038.jpg" alt="Giường gỗ óc chó, đầu giường nệm kem và cột gỗ ốp" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 39"><img src="../../img/g/hoang-van-thu-2pn-b-039.jpg" alt="Bàn trang điểm gỗ óc chó và ghế lưng cong đệm kem" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 40"><img src="../../img/g/hoang-van-thu-2pn-b-040.jpg" alt="Tủ đầu giường trắng khoét vòm, nền gỗ óc chó" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 41"><img src="../../img/g/hoang-van-thu-2pn-b-041.jpg" alt="Giường đầu nệm kem, ga gối xanh, tủ đầu giường trắng" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 42"><img src="../../img/g/hoang-van-thu-2pn-b-042.jpg" alt="Đầu giường bọc nệm kem, vách gỗ soi rãnh cạnh bàn" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 43"><img src="../../img/g/hoang-van-thu-2pn-b-043.jpg" alt="Giường gỗ óc chó và tủ đầu giường khoét vòm trắng" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 44"><img src="../../img/g/hoang-van-thu-2pn-b-044.jpg" alt="Bàn học chữ L mặt gỗ, chân trắng điểm cầu gỗ" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 45"><img src="../../img/g/hoang-van-thu-2pn-b-045.jpg" alt="Chân bàn học trắng điểm khối cầu gỗ cạnh cửa sổ" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 46"><img src="../../img/g/hoang-van-thu-2pn-b-046.jpg" alt="Đầu giường bọc nệm kem nối bàn trang điểm gỗ treo" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 47"><img src="../../img/g/hoang-van-thu-2pn-b-047.jpg" alt="Góc học tập bàn chữ L gỗ và ghế xoay cam" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 48"><img src="../../img/g/hoang-van-thu-2pn-b-048.jpg" alt="Kệ treo gỗ khung ống trắng trưng bày đồ chơi" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 49"><img src="../../img/g/hoang-van-thu-2pn-b-049.jpg" alt="Phòng ngủ giường gỗ, tủ áo trắng kịch trần, hốc vòm" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 50"><img src="../../img/g/hoang-van-thu-2pn-b-050.jpg" alt="Ghế xoay cam bên bàn học gỗ bo góc" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 51"><img src="../../img/g/hoang-van-thu-2pn-b-051.jpg" alt="Bàn ăn gỗ đầu bo tròn nối đảo bếp gạch xanh" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 52"><img src="../../img/g/hoang-van-thu-2pn-b-052.jpg" alt="Phòng ngủ bé giường bục hộc kéo, đầu giường bọc nệm" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 53"><img src="../../img/g/hoang-van-thu-2pn-b-053.jpg" alt="Chi tiết đầu giường bọc nệm kem và cột gỗ uốn cong" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 54"><img src="../../img/g/hoang-van-thu-2pn-b-054.jpg" alt="Tủ đầu giường treo bo cong và đầu giường bọc nệm" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 55"><img src="../../img/g/hoang-van-thu-2pn-b-055.jpg" alt="Tủ gầm cầu thang lót gỗ có đèn LED" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 56"><img src="../../img/g/hoang-van-thu-2pn-b-056.jpg" alt="Bàn học chân trụ cầu gỗ và ghế xoay cam" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 57"><img src="../../img/g/hoang-van-thu-2pn-b-057.jpg" alt="Tủ gầm cầu thang đựng chén bát, đèn LED" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 58"><img src="../../img/g/hoang-van-thu-2pn-b-058.jpg" alt="Bếp tủ trắng kịch trần, gạch thẻ xanh, tủ dưới gỗ" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 59"><img src="../../img/g/hoang-van-thu-2pn-b-059.jpg" alt="Bàn ăn gỗ đầu bo tròn nối đảo bếp mặt đá" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 60"><img src="../../img/g/hoang-van-thu-2pn-b-060.jpg" alt="Gạch thẻ xanh men bóng ốp so le sau bếp từ" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 61"><img src="../../img/g/hoang-van-thu-2pn-b-061.jpg" alt="Chậu rửa, gạch thẻ xanh trắng và kệ gỗ mở" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 62"><img src="../../img/g/hoang-van-thu-2pn-b-062.jpg" alt="Kệ gỗ mở treo bằng thanh trắng đầu cầu, đèn LED" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 63"><img src="../../img/g/hoang-van-thu-2pn-b-063.jpg" alt="Kệ kéo gỗ đặt đồ gia dụng cạnh tủ lạnh" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 64"><img src="../../img/g/hoang-van-thu-2pn-b-064.jpg" alt="Bếp từ trên mặt đá trắng, gạch thẻ xanh ốp tường" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 65"><img src="../../img/g/hoang-van-thu-2pn-b-065.jpg" alt="Góc bếp chữ L gạch thẻ xanh, kệ mở có đèn" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 66"><img src="../../img/g/hoang-van-thu-2pn-b-066.jpg" alt="Chậu rửa dưới kệ gỗ mở, gạch thẻ xanh trắng" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 67"><img src="../../img/g/hoang-van-thu-2pn-b-067.jpg" alt="Ghế gỗ lưng cong đệm kem bên bàn ăn chân soi rãnh" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 68"><img src="../../img/g/hoang-van-thu-2pn-b-068.jpg" alt="Kệ mở có đèn LED phía trên chậu rửa" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 69"><img src="../../img/g/hoang-van-thu-2pn-b-069.jpg" alt="Kệ gỗ mở đèn LED trên chậu rửa bếp" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 70"><img src="../../img/g/hoang-van-thu-2pn-b-070.jpg" alt="Cốc sứ trên kệ gỗ mở có đèn LED" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 71"><img src="../../img/g/hoang-van-thu-2pn-b-071.jpg" alt="Ghế gỗ lưng cong đệm kem quanh bàn ăn" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 72"><img src="../../img/g/hoang-van-thu-2pn-b-072.jpg" alt="Đảo bếp mặt đá trắng ốp gạch xanh, bếp chữ L phía sau" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 73"><img src="../../img/g/hoang-van-thu-2pn-b-073.jpg" alt="Tủ lạnh âm tủ gỗ và tủ kính gầm cầu thang" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 38"><img src="../../img/g/hoang-van-thu-2pn-b-039.jpg" alt="Bàn trang điểm gỗ óc chó và ghế lưng cong đệm kem" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 39"><img src="../../img/g/hoang-van-thu-2pn-b-040.jpg" alt="Tủ đầu giường trắng khoét vòm, nền gỗ óc chó" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 40"><img src="../../img/g/hoang-van-thu-2pn-b-041.jpg" alt="Giường đầu nệm kem, ga gối xanh, tủ đầu giường trắng" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 41"><img src="../../img/g/hoang-van-thu-2pn-b-042.jpg" alt="Đầu giường bọc nệm kem, vách gỗ soi rãnh cạnh bàn" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 42"><img src="../../img/g/hoang-van-thu-2pn-b-043.jpg" alt="Giường gỗ óc chó và tủ đầu giường khoét vòm trắng" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 43"><img src="../../img/g/hoang-van-thu-2pn-b-044.jpg" alt="Bàn học chữ L mặt gỗ, chân trắng điểm cầu gỗ" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 44"><img src="../../img/g/hoang-van-thu-2pn-b-045.jpg" alt="Chân bàn học trắng điểm khối cầu gỗ cạnh cửa sổ" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 45"><img src="../../img/g/hoang-van-thu-2pn-b-046.jpg" alt="Đầu giường bọc nệm kem nối bàn trang điểm gỗ treo" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 46"><img src="../../img/g/hoang-van-thu-2pn-b-047.jpg" alt="Góc học tập bàn chữ L gỗ và ghế xoay cam" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 47"><img src="../../img/g/hoang-van-thu-2pn-b-048.jpg" alt="Kệ treo gỗ khung ống trắng trưng bày đồ chơi" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 48"><img src="../../img/g/hoang-van-thu-2pn-b-049.jpg" alt="Phòng ngủ giường gỗ, tủ áo trắng kịch trần, hốc vòm" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 49"><img src="../../img/g/hoang-van-thu-2pn-b-050.jpg" alt="Ghế xoay cam bên bàn học gỗ bo góc" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 50"><img src="../../img/g/hoang-van-thu-2pn-b-051.jpg" alt="Bàn ăn gỗ đầu bo tròn nối đảo bếp gạch xanh" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 51"><img src="../../img/g/hoang-van-thu-2pn-b-052.jpg" alt="Phòng ngủ bé giường bục hộc kéo, đầu giường bọc nệm" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 52"><img src="../../img/g/hoang-van-thu-2pn-b-053.jpg" alt="Chi tiết đầu giường bọc nệm kem và cột gỗ uốn cong" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 53"><img src="../../img/g/hoang-van-thu-2pn-b-054.jpg" alt="Tủ đầu giường treo bo cong và đầu giường bọc nệm" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 54"><img src="../../img/g/hoang-van-thu-2pn-b-055.jpg" alt="Tủ gầm cầu thang lót gỗ có đèn LED" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 55"><img src="../../img/g/hoang-van-thu-2pn-b-056.jpg" alt="Bàn học chân trụ cầu gỗ và ghế xoay cam" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 56"><img src="../../img/g/hoang-van-thu-2pn-b-057.jpg" alt="Tủ gầm cầu thang đựng chén bát, đèn LED" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 57"><img src="../../img/g/hoang-van-thu-2pn-b-058.jpg" alt="Bếp tủ trắng kịch trần, gạch thẻ xanh, tủ dưới gỗ" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 58"><img src="../../img/g/hoang-van-thu-2pn-b-059.jpg" alt="Bàn ăn gỗ đầu bo tròn nối đảo bếp mặt đá" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 59"><img src="../../img/g/hoang-van-thu-2pn-b-060.jpg" alt="Gạch thẻ xanh men bóng ốp so le sau bếp từ" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 60"><img src="../../img/g/hoang-van-thu-2pn-b-061.jpg" alt="Chậu rửa, gạch thẻ xanh trắng và kệ gỗ mở" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 61"><img src="../../img/g/hoang-van-thu-2pn-b-062.jpg" alt="Kệ gỗ mở treo bằng thanh trắng đầu cầu, đèn LED" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 62"><img src="../../img/g/hoang-van-thu-2pn-b-063.jpg" alt="Kệ kéo gỗ đặt đồ gia dụng cạnh tủ lạnh" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 63"><img src="../../img/g/hoang-van-thu-2pn-b-064.jpg" alt="Bếp từ trên mặt đá trắng, gạch thẻ xanh ốp tường" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 64"><img src="../../img/g/hoang-van-thu-2pn-b-065.jpg" alt="Góc bếp chữ L gạch thẻ xanh, kệ mở có đèn" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 65"><img src="../../img/g/hoang-van-thu-2pn-b-066.jpg" alt="Chậu rửa dưới kệ gỗ mở, gạch thẻ xanh trắng" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 66"><img src="../../img/g/hoang-van-thu-2pn-b-067.jpg" alt="Ghế gỗ lưng cong đệm kem bên bàn ăn chân soi rãnh" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 67"><img src="../../img/g/hoang-van-thu-2pn-b-068.jpg" alt="Kệ mở có đèn LED phía trên chậu rửa" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 68"><img src="../../img/g/hoang-van-thu-2pn-b-069.jpg" alt="Kệ gỗ mở đèn LED trên chậu rửa bếp" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 69"><img src="../../img/g/hoang-van-thu-2pn-b-070.jpg" alt="Cốc sứ trên kệ gỗ mở có đèn LED" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 70"><img src="../../img/g/hoang-van-thu-2pn-b-071.jpg" alt="Ghế gỗ lưng cong đệm kem quanh bàn ăn" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 71"><img src="../../img/g/hoang-van-thu-2pn-b-072.jpg" alt="Đảo bếp mặt đá trắng ốp gạch xanh, bếp chữ L phía sau" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 72"><img src="../../img/g/hoang-van-thu-2pn-b-073.jpg" alt="Tủ lạnh âm tủ gỗ và tủ kính gầm cầu thang" width="733" height="1100" loading="lazy"></button>
 </div></div>
 <section><div class="wrap"><h2>Căn hộ khác tại Hoàng Văn Thụ</h2><div class="grid">
 <article class="pj" data-type="can-ho" id="cc-hoang-van-thu-2pn-a">
-<a class="pj-media" href="../../du-an/can-ho-hoang-van-thu-2pn-vang-may-tre/" aria-label="Xem dự án CC Hoàng Văn Thụ · Căn 2PN vàng nắng và mây tre"><img src="../../img/cc-hoang-van-thu-2pn-a-1.jpg" alt="Phòng ngủ tường vàng với hốc vòm và bàn làm việc mặt mây – CC Hoàng Văn Thụ căn 2PN" width="1280" height="853" loading="lazy"><span class="cnt">36 ảnh</span></a>
+<a class="pj-media" href="../../du-an/can-ho-hoang-van-thu-2pn-vang-may-tre/" aria-label="Xem dự án CC Hoàng Văn Thụ · Căn 2PN vàng nắng và mây tre"><img src="../../img/cc-hoang-van-thu-2pn-a-1.jpg" alt="Phòng ngủ tường vàng với hốc vòm và bàn làm việc mặt mây – CC Hoàng Văn Thụ căn 2PN" width="1280" height="853" loading="lazy"><span class="cnt">35 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Căn hộ · 2PN · Chung cư</p><h3><a href="../../du-an/can-ho-hoang-van-thu-2pn-vang-may-tre/">CC Hoàng Văn Thụ · Căn 2PN vàng nắng và mây tre</a></h3><p class="pj-desc">Tường vàng nắng làm nền cho gỗ sồi và mây đan.</p></div>
 </article>
 <article class="pj" data-type="can-ho" id="hoang-van-thu-2pn-c">
-<a class="pj-media" href="../../du-an/can-ho-hoang-van-thu-2pn-xanh-duong/" aria-label="Xem dự án CC Hoàng Văn Thụ · Căn 2PN xanh dương"><img src="../../img/g/hoang-van-thu-2pn-c-003.jpg" alt="Bàn trà trắng mặt gỗ, kệ TV trắng, tường xanh dương – CC Hoàng Văn Thụ · Căn 2PN xanh dương" width="591" height="693" loading="lazy"><span class="cnt">27 ảnh</span></a>
+<a class="pj-media" href="../../du-an/can-ho-hoang-van-thu-2pn-xanh-duong/" aria-label="Xem dự án CC Hoàng Văn Thụ · Căn 2PN xanh dương"><img src="../../img/g/hoang-van-thu-2pn-c-003.jpg" alt="Bàn trà trắng mặt gỗ, kệ TV trắng, tường xanh dương – CC Hoàng Văn Thụ · Căn 2PN xanh dương" width="591" height="693" loading="lazy"><span class="cnt">26 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Căn hộ · 2PN · Chung cư</p><h3><a href="../../du-an/can-ho-hoang-van-thu-2pn-xanh-duong/">CC Hoàng Văn Thụ · Căn 2PN xanh dương</a></h3><p class="pj-desc">Căn hộ hai phòng ngủ tông xanh dương, kệ tivi trắng, bàn ăn gỗ và đèn chùm đồng.</p></div>
 </article>
 </div><p class="more-link"><a class="btn-more" href="../../du-an/can-ho-hoang-van-thu/">Xem tất cả</a></p></div></section>

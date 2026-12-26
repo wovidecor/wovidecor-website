@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/can-ho-iec-long-van-2pn-xanh-sage/#du-an", "name": "Căn hộ IEC Long Vân · 2PN xanh sage", "description": "Wovi Decor thiết kế và thi công nội thất căn hộ 2 phòng ngủ tại IEC Long Vân với gam trắng kem, gỗ sáng và điểm nhấn xanh sage. Phòng khách mở liền bếp: tường tivi sơn hiệu ứng xanh sage, sofa trắng tựa vào kệ gỗ thấp bo cong, kệ tivi trắng trên chân gỗ tiện. Góc ăn nằm trong hốc vòm xanh có băng ngồi, bàn gỗ, ghế lưng mây và đèn thả đĩa trắng. Bếp chữ I dùng tủ dưới shaker màu kem, tủ trên soi rãnh với cửa kính gân bo vòm, gạch thẻ xanh men gợn và sàn gạch hoa. Lối vào có tủ giày gỗ, hốc vòm kèm ghế. Phòng ngủ chính tường xanh mint, giường bục ngăn kéo, góc làm việc có hốc kệ vòm. Phòng bé có giường tầng hồng hình mái nhà, ô cửa tai thỏ và góc học.", "url": "https://wovidecor.vn/du-an/can-ho-iec-long-van-2pn-xanh-sage/", "image": ["https://wovidecor.vn/img/g/iec-long-van-2pn-002.jpg", "https://wovidecor.vn/img/g/iec-long-van-2pn-001.jpg", "https://wovidecor.vn/img/g/iec-long-van-2pn-003.jpg", "https://wovidecor.vn/img/g/iec-long-van-2pn-004.jpg", "https://wovidecor.vn/img/g/iec-long-van-2pn-005.jpg", "https://wovidecor.vn/img/g/iec-long-van-2pn-006.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}, "about": {"@type": "ApartmentComplex", "name": "Chung cư IEC Long Vân"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Chung cư IEC Long Vân", "item": "https://wovidecor.vn/du-an/can-ho-iec-long-van/"}, {"@type": "ListItem", "position": 4, "name": "IEC Long Vân · Căn 2PN xanh sage"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -308,55 +317,53 @@ footer .logo{width:170px;margin-bottom:14px}
 <button type="button" aria-label="Phóng to ảnh 72"><img src="../../img/g/iec-long-van-2pn-072.jpg" alt="Phòng ngủ tường mint, tranh đồng hoa, giường hộc kéo" width="733" height="1100" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 73"><img src="../../img/g/iec-long-van-2pn-073.jpg" alt="Đầu giường bọc da kem viền gỗ, tường xanh" width="733" height="1100" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 74"><img src="../../img/g/iec-long-van-2pn-074.jpg" alt="Đầu giường bọc kem, tranh cánh đồng hoa" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 75"><img src="../../img/g/iec-long-van-2pn-075.jpg" alt="Giường ngủ đầu giường bo tròn, tường xanh mint" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 76"><img src="../../img/g/iec-long-van-2pn-076.jpg" alt="Giường bục trắng, tranh hoa trên tường xanh mint" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 77"><img src="../../img/g/iec-long-van-2pn-077.jpg" alt="Giường đầu bọc kem trên tường xanh mint" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 78"><img src="../../img/g/iec-long-van-2pn-078.jpg" alt="Giường bục ngăn kéo, đèn bàn lượn sóng" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 79"><img src="../../img/g/iec-long-van-2pn-079.jpg" alt="Bàn làm việc trắng cạnh giường, tường xanh mint" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 80"><img src="../../img/g/iec-long-van-2pn-080.jpg" alt="Bàn làm việc trắng bo cong, đèn bàn lượn sóng" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 81"><img src="../../img/g/iec-long-van-2pn-081.jpg" alt="Phòng làm việc tủ áo trắng, gương LED dáng lượn" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 82"><img src="../../img/g/iec-long-van-2pn-082.jpg" alt="Bàn làm việc trắng bo góc cạnh cửa sổ" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 83"><img src="../../img/g/iec-long-van-2pn-083.jpg" alt="Góc làm việc bàn trắng, hốc kệ vòm có đèn" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 84"><img src="../../img/g/iec-long-van-2pn-084.jpg" alt="Ghế da cam, bàn trắng, hốc kệ vòm có đèn" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 85"><img src="../../img/g/iec-long-van-2pn-085.jpg" alt="Ghế xoay da cam trước bàn làm việc trắng" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 86"><img src="../../img/g/iec-long-van-2pn-086.jpg" alt="Góc làm việc cạnh giường, ghế da cam" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 87"><img src="../../img/g/iec-long-van-2pn-087.jpg" alt="Tủ ngăn kéo trắng, kệ gỗ trụ chống trần" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 88"><img src="../../img/g/iec-long-van-2pn-088.jpg" alt="Toàn cảnh phòng bé: giường tầng hồng và bàn học" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 89"><img src="../../img/g/iec-long-van-2pn-089.jpg" alt="Phòng bé giường tầng hồng mái nhà, bàn học ghế cam" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 90"><img src="../../img/g/iec-long-van-2pn-090.jpg" alt="Phòng bé giường tầng hồng, kệ sách, góc học" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 91"><img src="../../img/g/iec-long-van-2pn-091.jpg" alt="Phòng bé hồng cam với giường tầng tai thỏ" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 92"><img src="../../img/g/iec-long-van-2pn-092.jpg" alt="Giường dưới hộc kéo gỗ, giường tầng mái nhà hồng" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 93"><img src="../../img/g/iec-long-van-2pn-093.jpg" alt="Phòng bé: giường tầng, bàn học gỗ, ghế cam" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 94"><img src="../../img/g/iec-long-van-2pn-094.jpg" alt="Giường tầng tai thỏ hồng trên giường dưới cam đào" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 95"><img src="../../img/g/iec-long-van-2pn-095.jpg" alt="Giường tầng trên khoét tai thỏ màu hồng" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 96"><img src="../../img/g/iec-long-van-2pn-096.jpg" alt="Giường tầng hồng ô tai thỏ, khung mái nhà" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 97"><img src="../../img/g/iec-long-van-2pn-097.jpg" alt="Giường tầng hồng khoét lỗ, bậc thang hộc kéo" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 98"><img src="../../img/g/iec-long-van-2pn-098.jpg" alt="Khung giường tầng hình mái nhà màu hồng" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 99"><img src="../../img/g/iec-long-van-2pn-099.jpg" alt="Lan can giường tầng mái nhà, kệ sách hồng" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 100"><img src="../../img/g/iec-long-van-2pn-100.jpg" alt="Giường tầng mái nhà hồng nhìn từ dưới lên" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 101"><img src="../../img/g/iec-long-van-2pn-101.jpg" alt="Giường dưới đầu giường vỏ sò, tủ đầu giường trắng" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 102"><img src="../../img/g/iec-long-van-2pn-102.jpg" alt="Giường dưới đầu giường vỏ sò, tab đầu giường chân cầu gỗ" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 103"><img src="../../img/g/iec-long-van-2pn-103.jpg" alt="Giường dưới chăn cam đào, ốp gỗ vân sáng" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 104"><img src="../../img/g/iec-long-van-2pn-104.jpg" alt="Giường dưới đầu vỏ sò, kệ sách hồng, ghế cam" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 105"><img src="../../img/g/iec-long-van-2pn-105.jpg" alt="Tủ đầu giường trắng, chân cầu gỗ, bình hoa" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 106"><img src="../../img/g/iec-long-van-2pn-106.jpg" alt="Góc học tập, kệ đàn ukulele, tủ hồng kính vòm" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 107"><img src="../../img/g/iec-long-van-2pn-107.jpg" alt="Kệ hồng trưng đàn ukulele, tủ kính vòm có đèn" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 108"><img src="../../img/g/iec-long-van-2pn-108.jpg" alt="Bàn học gỗ, ghế xoay cam, móc gỗ tròn" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 109"><img src="../../img/g/iec-long-van-2pn-109.jpg" alt="Bàn học gỗ, tủ hồng cửa kính sọc, móc gỗ tròn" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 110"><img src="../../img/g/iec-long-van-2pn-110.jpg" alt="Ghế xoay cam ở góc học tập" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 111"><img src="../../img/g/iec-long-van-2pn-111.jpg" alt="Tủ treo hồng cửa kính vòm, móc gỗ tròn" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 112"><img src="../../img/g/iec-long-van-2pn-112.jpg" alt="Tủ áo trắng cửa vòm, tủ treo hồng nhìn từ giường tầng" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 113"><img src="../../img/g/iec-long-van-2pn-113.jpg" alt="Kệ góc trắng tay vịn hồng, bàn học phía sau" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 114"><img src="../../img/g/iec-long-van-2pn-114.jpg" alt="Kệ trắng tay vịn hồng với balo kỳ lân của bé" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 115"><img src="../../img/g/iec-long-van-2pn-115.jpg" alt="Đầu giường vòm cung kem trên tường hồng" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 116"><img src="../../img/g/iec-long-van-2pn-116.jpg" alt="Rèm sáo trắng cửa sổ phòng bé hồng" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 117"><img src="../../img/g/iec-long-van-2pn-117.jpg" alt="Giường bé tường hồng cạnh cửa sổ rèm sáo" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 118"><img src="../../img/g/iec-long-van-2pn-118.jpg" alt="Bể cá vàng ngoài ban công" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 119"><img src="../../img/g/iec-long-van-2pn-119.jpg" alt="Bể cá ban công nhìn qua rèm sáo gỗ" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 120"><img src="../../img/g/iec-long-van-2pn-120.jpg" alt="Cửa sổ rèm gỗ nhìn ra bể cá vàng ban công" width="1100" height="733" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 121"><img src="../../img/g/iec-long-van-2pn-121.jpg" alt="Bể cá vàng ngoài ban công nhìn qua cửa sổ" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 122"><img src="../../img/g/iec-long-van-2pn-122.jpg" alt="Bể cá vàng ngoài ban công" width="733" height="1100" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 123"><img src="../../img/g/iec-long-van-2pn-123.jpg" alt="Cá vàng trong bể kính ban công" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 75"><img src="../../img/g/iec-long-van-2pn-076.jpg" alt="Giường bục trắng, tranh hoa trên tường xanh mint" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 76"><img src="../../img/g/iec-long-van-2pn-077.jpg" alt="Giường đầu bọc kem trên tường xanh mint" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 77"><img src="../../img/g/iec-long-van-2pn-078.jpg" alt="Giường bục ngăn kéo, đèn bàn lượn sóng" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 78"><img src="../../img/g/iec-long-van-2pn-079.jpg" alt="Bàn làm việc trắng cạnh giường, tường xanh mint" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 79"><img src="../../img/g/iec-long-van-2pn-080.jpg" alt="Bàn làm việc trắng bo cong, đèn bàn lượn sóng" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 80"><img src="../../img/g/iec-long-van-2pn-081.jpg" alt="Phòng làm việc tủ áo trắng, gương LED dáng lượn" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 81"><img src="../../img/g/iec-long-van-2pn-082.jpg" alt="Bàn làm việc trắng bo góc cạnh cửa sổ" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 82"><img src="../../img/g/iec-long-van-2pn-083.jpg" alt="Góc làm việc bàn trắng, hốc kệ vòm có đèn" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 83"><img src="../../img/g/iec-long-van-2pn-084.jpg" alt="Ghế da cam, bàn trắng, hốc kệ vòm có đèn" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 84"><img src="../../img/g/iec-long-van-2pn-085.jpg" alt="Ghế xoay da cam trước bàn làm việc trắng" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 85"><img src="../../img/g/iec-long-van-2pn-086.jpg" alt="Góc làm việc cạnh giường, ghế da cam" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 86"><img src="../../img/g/iec-long-van-2pn-087.jpg" alt="Tủ ngăn kéo trắng, kệ gỗ trụ chống trần" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 87"><img src="../../img/g/iec-long-van-2pn-088.jpg" alt="Toàn cảnh phòng bé: giường tầng hồng và bàn học" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 88"><img src="../../img/g/iec-long-van-2pn-089.jpg" alt="Phòng bé giường tầng hồng mái nhà, bàn học ghế cam" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 89"><img src="../../img/g/iec-long-van-2pn-090.jpg" alt="Phòng bé giường tầng hồng, kệ sách, góc học" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 90"><img src="../../img/g/iec-long-van-2pn-091.jpg" alt="Phòng bé hồng cam với giường tầng tai thỏ" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 91"><img src="../../img/g/iec-long-van-2pn-092.jpg" alt="Giường dưới hộc kéo gỗ, giường tầng mái nhà hồng" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 92"><img src="../../img/g/iec-long-van-2pn-093.jpg" alt="Phòng bé: giường tầng, bàn học gỗ, ghế cam" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 93"><img src="../../img/g/iec-long-van-2pn-094.jpg" alt="Giường tầng tai thỏ hồng trên giường dưới cam đào" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 94"><img src="../../img/g/iec-long-van-2pn-095.jpg" alt="Giường tầng trên khoét tai thỏ màu hồng" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 95"><img src="../../img/g/iec-long-van-2pn-097.jpg" alt="Giường tầng hồng khoét lỗ, bậc thang hộc kéo" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 96"><img src="../../img/g/iec-long-van-2pn-098.jpg" alt="Khung giường tầng hình mái nhà màu hồng" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 97"><img src="../../img/g/iec-long-van-2pn-099.jpg" alt="Lan can giường tầng mái nhà, kệ sách hồng" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 98"><img src="../../img/g/iec-long-van-2pn-100.jpg" alt="Giường tầng mái nhà hồng nhìn từ dưới lên" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 99"><img src="../../img/g/iec-long-van-2pn-101.jpg" alt="Giường dưới đầu giường vỏ sò, tủ đầu giường trắng" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 100"><img src="../../img/g/iec-long-van-2pn-102.jpg" alt="Giường dưới đầu giường vỏ sò, tab đầu giường chân cầu gỗ" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 101"><img src="../../img/g/iec-long-van-2pn-103.jpg" alt="Giường dưới chăn cam đào, ốp gỗ vân sáng" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 102"><img src="../../img/g/iec-long-van-2pn-104.jpg" alt="Giường dưới đầu vỏ sò, kệ sách hồng, ghế cam" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 103"><img src="../../img/g/iec-long-van-2pn-105.jpg" alt="Tủ đầu giường trắng, chân cầu gỗ, bình hoa" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 104"><img src="../../img/g/iec-long-van-2pn-106.jpg" alt="Góc học tập, kệ đàn ukulele, tủ hồng kính vòm" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 105"><img src="../../img/g/iec-long-van-2pn-107.jpg" alt="Kệ hồng trưng đàn ukulele, tủ kính vòm có đèn" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 106"><img src="../../img/g/iec-long-van-2pn-108.jpg" alt="Bàn học gỗ, ghế xoay cam, móc gỗ tròn" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 107"><img src="../../img/g/iec-long-van-2pn-109.jpg" alt="Bàn học gỗ, tủ hồng cửa kính sọc, móc gỗ tròn" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 108"><img src="../../img/g/iec-long-van-2pn-110.jpg" alt="Ghế xoay cam ở góc học tập" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 109"><img src="../../img/g/iec-long-van-2pn-111.jpg" alt="Tủ treo hồng cửa kính vòm, móc gỗ tròn" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 110"><img src="../../img/g/iec-long-van-2pn-112.jpg" alt="Tủ áo trắng cửa vòm, tủ treo hồng nhìn từ giường tầng" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 111"><img src="../../img/g/iec-long-van-2pn-113.jpg" alt="Kệ góc trắng tay vịn hồng, bàn học phía sau" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 112"><img src="../../img/g/iec-long-van-2pn-114.jpg" alt="Kệ trắng tay vịn hồng với balo kỳ lân của bé" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 113"><img src="../../img/g/iec-long-van-2pn-115.jpg" alt="Đầu giường vòm cung kem trên tường hồng" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 114"><img src="../../img/g/iec-long-van-2pn-116.jpg" alt="Rèm sáo trắng cửa sổ phòng bé hồng" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 115"><img src="../../img/g/iec-long-van-2pn-117.jpg" alt="Giường bé tường hồng cạnh cửa sổ rèm sáo" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 116"><img src="../../img/g/iec-long-van-2pn-118.jpg" alt="Bể cá vàng ngoài ban công" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 117"><img src="../../img/g/iec-long-van-2pn-119.jpg" alt="Bể cá ban công nhìn qua rèm sáo gỗ" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 118"><img src="../../img/g/iec-long-van-2pn-120.jpg" alt="Cửa sổ rèm gỗ nhìn ra bể cá vàng ban công" width="1100" height="733" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 119"><img src="../../img/g/iec-long-van-2pn-121.jpg" alt="Bể cá vàng ngoài ban công nhìn qua cửa sổ" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 120"><img src="../../img/g/iec-long-van-2pn-122.jpg" alt="Bể cá vàng ngoài ban công" width="733" height="1100" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 121"><img src="../../img/g/iec-long-van-2pn-123.jpg" alt="Cá vàng trong bể kính ban công" width="1100" height="733" loading="lazy"></button>
 </div></div>
 <section><div class="wrap"><h2>Căn hộ khác tại IEC Long Vân</h2><div class="grid">
 <article class="pj" data-type="can-ho" id="iec-long-van-54m2">

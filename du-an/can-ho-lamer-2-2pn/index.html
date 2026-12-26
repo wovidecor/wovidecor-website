@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/can-ho-lamer-2-2pn/#du-an", "name": "Căn hộ Lamer 2 · 2PN", "description": "Căn hộ hai phòng ngủ tại Lamer 2, Quy Nhơn do Wovi Decor thiết kế và thi công nội thất theo tông kem sáng, gỗ sồi và trắng. Phòng khách đặt sofa vải kem trước mảng tường vòm, bàn trà tròn mặt đá chân gỗ bản dẹt, kệ tivi gỗ sồi mặt trắng bo tròn đầu và kệ treo có đèn hắt. Góc ăn dùng bàn mặt đá trên chân gỗ khoét vòm, ghế lưng mây khung đen và băng ghế nệm cam, nhìn sang bếp qua ô cửa vòm kính gân. Lối vào có hệ tủ trắng kịch trần ôm một tấm gương vòm viền đèn và băng ngồi thay giày. Phòng ngủ dùng giường bệt có hộc đặt trong hốc vòm, ốp lambris trắng đầu giường, bàn trang điểm liền tủ áo cánh trắng; phòng còn lại có tủ áo cánh vòm với tay nắm gỗ tròn.", "url": "https://wovidecor.vn/du-an/can-ho-lamer-2-2pn/", "image": ["https://wovidecor.vn/img/g/lamer2-2pn-d-001.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-d-002.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-d-003.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-d-004.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-d-005.jpg", "https://wovidecor.vn/img/g/lamer2-2pn-d-006.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}, "about": {"@type": "ApartmentComplex", "name": "Chung cư Lamer 2"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Chung cư Lamer 2", "item": "https://wovidecor.vn/du-an/can-ho-lamer-2/"}, {"@type": "ListItem", "position": 4, "name": "Lamer 2 · Căn 2PN"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -252,47 +261,42 @@ footer .logo{width:170px;margin-bottom:14px}
 <button type="button" aria-label="Phóng to ảnh 16"><img src="../../img/g/lamer2-2pn-d-016.jpg" alt="Cửa kính ban công nhìn ra cây xanh, gối sofa – căn hộ Lamer 2" width="452" height="693" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 17"><img src="../../img/g/lamer2-2pn-d-017.jpg" alt="Phòng ngủ bé, quây cũi trắng, tủ ngăn kéo trắng – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
 <button type="button" aria-label="Phóng to ảnh 18"><img src="../../img/g/lamer2-2pn-d-018.jpg" alt="Phòng bé, tủ áo cánh vòm trắng, tủ ngăn kéo – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 19"><img src="../../img/g/lamer2-2pn-d-019.jpg" alt="Phòng bé, quây cũi trắng (trùng ảnh 004) – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 20"><img src="../../img/g/lamer2-2pn-d-020.jpg" alt="Phòng bé, quây cũi, tủ áo cánh vòm, bóng gấu – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 21"><img src="../../img/g/lamer2-2pn-d-021.jpg" alt="Phòng bé, tủ áo cánh vòm trắng (gần trùng ảnh 005) – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 22"><img src="../../img/g/lamer2-2pn-d-022.jpg" alt="Phòng bé, quây cũi, tủ áo vòm, cửa gỗ – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 23"><img src="../../img/g/lamer2-2pn-d-023.jpg" alt="Phòng ngủ, giường bệt trong hốc vòm, bàn trang điểm, ghế mây – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 24"><img src="../../img/g/lamer2-2pn-d-024.jpg" alt="Phòng ngủ, kệ gỗ treo tường, tủ áo trắng, cửa gỗ – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 25"><img src="../../img/g/lamer2-2pn-d-025.jpg" alt="Cận cảnh bàn trang điểm, ghế mây gỗ đen, thảm tròn – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 26"><img src="../../img/g/lamer2-2pn-d-026.jpg" alt="Cận cảnh kệ bàn trang điểm có đèn LED, gương bo góc – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 27"><img src="../../img/g/lamer2-2pn-d-027.jpg" alt="Giường bệt, ốp lam trắng đầu giường, đèn thả, bàn đầu giường đen – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 28"><img src="../../img/g/lamer2-2pn-d-028.jpg" alt="Cận cảnh đèn thả trắng phòng ngủ, tủ áo trắng – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 29"><img src="../../img/g/lamer2-2pn-d-029.jpg" alt="Cận cảnh giường, gối ôm hồng cam, ốp lam đầu giường – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 30"><img src="../../img/g/lamer2-2pn-d-030.jpg" alt="Phòng ngủ phụ, giường bệt cạnh cửa sổ, rèm be, bàn trang điểm – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 31"><img src="../../img/g/lamer2-2pn-d-031.jpg" alt="Hệ tủ áo trắng kịch trần, bàn trang điểm tích hợp, hốc vòm – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 32"><img src="../../img/g/lamer2-2pn-d-032.jpg" alt="Góc đầu giường, bình hoa đồng tiền, bàn tròn chân đen – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 33"><img src="../../img/g/lamer2-2pn-d-033.jpg" alt="Giường bệt cạnh cửa sổ, ngăn kéo dưới giường, ghế mây – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 34"><img src="../../img/g/lamer2-2pn-d-034.jpg" alt="Phòng ngủ, giường bệt trong hốc vòm, bàn trang điểm (gần giống 010) – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 35"><img src="../../img/g/lamer2-2pn-d-035.jpg" alt="Phòng ngủ nhìn từ hốc vòm ra hệ tủ áo trắng và bàn trang điểm – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 36"><img src="../../img/g/lamer2-2pn-d-036.jpg" alt="Giường bệt, gối ôm hồng, đèn thả, bàn đầu giường – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 37"><img src="../../img/g/lamer2-2pn-d-037.jpg" alt="Phòng ngủ, giường bệt hốc vòm, tủ áo và bàn trang điểm trắng – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 38"><img src="../../img/g/lamer2-2pn-d-038.jpg" alt="Bàn ăn đá trắng, ghế mây, tủ gỗ sồi, đèn thả thủy tinh, cửa vòm bếp – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 39"><img src="../../img/g/lamer2-2pn-d-039.jpg" alt="Bếp, gạch thẻ xanh xám ốp tường, máy hút mùi, bếp từ – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 40"><img src="../../img/g/lamer2-2pn-d-040.jpg" alt="Góc bếp, chậu rửa đen, gạch thẻ xanh xám, mặt đá trắng – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 41"><img src="../../img/g/lamer2-2pn-d-041.jpg" alt="Tủ bếp trên trắng bóng, gạch thẻ xanh xám, tiền cảnh hoa mờ – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 42"><img src="../../img/g/lamer2-2pn-d-042.jpg" alt="Bếp chữ I nhìn qua cửa vòm, tủ trắng, tủ lạnh đen – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 43"><img src="../../img/g/lamer2-2pn-d-043.jpg" alt="Tủ giày gỗ sồi, tủ treo cánh vòm kính, móc treo, cửa vòm vào bếp – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 44"><img src="../../img/g/lamer2-2pn-d-044.jpg" alt="Bàn ăn, ghế mây lưng tròn, vách kính vòm sang bếp, đèn tường – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 45"><img src="../../img/g/lamer2-2pn-d-045.jpg" alt="Cận cảnh tủ treo cánh vòm kính gân, thanh móc gỗ có LED – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 46"><img src="../../img/g/lamer2-2pn-d-046.jpg" alt="Đèn thả thủy tinh trên bàn ăn, kệ gỗ có LED, góc tivi – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 47"><img src="../../img/g/lamer2-2pn-d-047.jpg" alt="Toàn cảnh bàn ăn và bếp, vách kính vòm, quầy gỗ sồi, đèn thả – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 48"><img src="../../img/g/lamer2-2pn-d-048.jpg" alt="Tủ lối vào trắng, gương vòm có LED, ghế ngồi thay giày – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 49"><img src="../../img/g/lamer2-2pn-d-049.jpg" alt="Đèn thả thủy tinh, kệ gỗ LED (gần trùng ảnh 033) – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 50"><img src="../../img/g/lamer2-2pn-d-050.jpg" alt="Tủ lối vào, gương vòm LED (gần trùng ảnh 035) – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 51"><img src="../../img/g/lamer2-2pn-d-051.jpg" alt="Bàn ăn đá trắng, ghế mây, sofa kem phía sau, đèn tường – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 52"><img src="../../img/g/lamer2-2pn-d-052.jpg" alt="Cận cảnh ghế ăn mây khung đen, đệm kem – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 53"><img src="../../img/g/lamer2-2pn-d-053.jpg" alt="Tủ treo cánh vòm kính gân, thanh móc gỗ LED (gần trùng ảnh 032) – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 54"><img src="../../img/g/lamer2-2pn-d-054.jpg" alt="Toàn cảnh phòng khách-ăn, kệ tivi, tủ lối vào gương vòm, hành lang – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 55"><img src="../../img/g/lamer2-2pn-d-055.jpg" alt="Phòng khách nhìn từ bàn ăn, kệ tivi gỗ, kệ LED, đèn thả thủy tinh – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 56"><img src="../../img/g/lamer2-2pn-d-056.jpg" alt="Ghế ăn mây nhìn về vách kính bếp, tiền cảnh lá xanh mờ – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 57"><img src="../../img/g/lamer2-2pn-d-057.jpg" alt="Hai ghế ăn mây trước bàn đá trắng, cửa kính gân – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 58"><img src="../../img/g/lamer2-2pn-d-058.jpg" alt="Gương vòm LED trên tủ lối vào, phản chiếu tủ giày gỗ – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
-<button type="button" aria-label="Phóng to ảnh 59"><img src="../../img/g/lamer2-2pn-d-059.jpg" alt="Góc ăn nhìn từ sofa, bàn chân vòm gỗ, băng ghế đệm cam, vách kính vòm – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 19"><img src="../../img/g/lamer2-2pn-d-020.jpg" alt="Phòng bé, quây cũi, tủ áo cánh vòm, bóng gấu – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 20"><img src="../../img/g/lamer2-2pn-d-022.jpg" alt="Phòng bé, quây cũi, tủ áo vòm, cửa gỗ – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 21"><img src="../../img/g/lamer2-2pn-d-023.jpg" alt="Phòng ngủ, giường bệt trong hốc vòm, bàn trang điểm, ghế mây – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 22"><img src="../../img/g/lamer2-2pn-d-024.jpg" alt="Phòng ngủ, kệ gỗ treo tường, tủ áo trắng, cửa gỗ – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 23"><img src="../../img/g/lamer2-2pn-d-025.jpg" alt="Cận cảnh bàn trang điểm, ghế mây gỗ đen, thảm tròn – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 24"><img src="../../img/g/lamer2-2pn-d-026.jpg" alt="Cận cảnh kệ bàn trang điểm có đèn LED, gương bo góc – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 25"><img src="../../img/g/lamer2-2pn-d-027.jpg" alt="Giường bệt, ốp lam trắng đầu giường, đèn thả, bàn đầu giường đen – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 26"><img src="../../img/g/lamer2-2pn-d-028.jpg" alt="Cận cảnh đèn thả trắng phòng ngủ, tủ áo trắng – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 27"><img src="../../img/g/lamer2-2pn-d-029.jpg" alt="Cận cảnh giường, gối ôm hồng cam, ốp lam đầu giường – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 28"><img src="../../img/g/lamer2-2pn-d-030.jpg" alt="Phòng ngủ phụ, giường bệt cạnh cửa sổ, rèm be, bàn trang điểm – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 29"><img src="../../img/g/lamer2-2pn-d-031.jpg" alt="Hệ tủ áo trắng kịch trần, bàn trang điểm tích hợp, hốc vòm – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 30"><img src="../../img/g/lamer2-2pn-d-032.jpg" alt="Góc đầu giường, bình hoa đồng tiền, bàn tròn chân đen – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 31"><img src="../../img/g/lamer2-2pn-d-033.jpg" alt="Giường bệt cạnh cửa sổ, ngăn kéo dưới giường, ghế mây – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 32"><img src="../../img/g/lamer2-2pn-d-034.jpg" alt="Phòng ngủ, giường bệt trong hốc vòm, bàn trang điểm (gần giống 010) – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 33"><img src="../../img/g/lamer2-2pn-d-035.jpg" alt="Phòng ngủ nhìn từ hốc vòm ra hệ tủ áo trắng và bàn trang điểm – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 34"><img src="../../img/g/lamer2-2pn-d-036.jpg" alt="Giường bệt, gối ôm hồng, đèn thả, bàn đầu giường – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 35"><img src="../../img/g/lamer2-2pn-d-037.jpg" alt="Phòng ngủ, giường bệt hốc vòm, tủ áo và bàn trang điểm trắng – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 36"><img src="../../img/g/lamer2-2pn-d-038.jpg" alt="Bàn ăn đá trắng, ghế mây, tủ gỗ sồi, đèn thả thủy tinh, cửa vòm bếp – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 37"><img src="../../img/g/lamer2-2pn-d-039.jpg" alt="Bếp, gạch thẻ xanh xám ốp tường, máy hút mùi, bếp từ – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 38"><img src="../../img/g/lamer2-2pn-d-040.jpg" alt="Góc bếp, chậu rửa đen, gạch thẻ xanh xám, mặt đá trắng – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 39"><img src="../../img/g/lamer2-2pn-d-041.jpg" alt="Tủ bếp trên trắng bóng, gạch thẻ xanh xám, tiền cảnh hoa mờ – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 40"><img src="../../img/g/lamer2-2pn-d-042.jpg" alt="Bếp chữ I nhìn qua cửa vòm, tủ trắng, tủ lạnh đen – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 41"><img src="../../img/g/lamer2-2pn-d-043.jpg" alt="Tủ giày gỗ sồi, tủ treo cánh vòm kính, móc treo, cửa vòm vào bếp – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 42"><img src="../../img/g/lamer2-2pn-d-044.jpg" alt="Bàn ăn, ghế mây lưng tròn, vách kính vòm sang bếp, đèn tường – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 43"><img src="../../img/g/lamer2-2pn-d-045.jpg" alt="Cận cảnh tủ treo cánh vòm kính gân, thanh móc gỗ có LED – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 44"><img src="../../img/g/lamer2-2pn-d-046.jpg" alt="Đèn thả thủy tinh trên bàn ăn, kệ gỗ có LED, góc tivi – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 45"><img src="../../img/g/lamer2-2pn-d-047.jpg" alt="Toàn cảnh bàn ăn và bếp, vách kính vòm, quầy gỗ sồi, đèn thả – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 46"><img src="../../img/g/lamer2-2pn-d-048.jpg" alt="Tủ lối vào trắng, gương vòm có LED, ghế ngồi thay giày – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 47"><img src="../../img/g/lamer2-2pn-d-051.jpg" alt="Bàn ăn đá trắng, ghế mây, sofa kem phía sau, đèn tường – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 48"><img src="../../img/g/lamer2-2pn-d-052.jpg" alt="Cận cảnh ghế ăn mây khung đen, đệm kem – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 49"><img src="../../img/g/lamer2-2pn-d-054.jpg" alt="Toàn cảnh phòng khách-ăn, kệ tivi, tủ lối vào gương vòm, hành lang – căn hộ Lamer 2" width="763" height="464" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 50"><img src="../../img/g/lamer2-2pn-d-055.jpg" alt="Phòng khách nhìn từ bàn ăn, kệ tivi gỗ, kệ LED, đèn thả thủy tinh – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 51"><img src="../../img/g/lamer2-2pn-d-056.jpg" alt="Ghế ăn mây nhìn về vách kính bếp, tiền cảnh lá xanh mờ – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 52"><img src="../../img/g/lamer2-2pn-d-057.jpg" alt="Hai ghế ăn mây trước bàn đá trắng, cửa kính gân – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 53"><img src="../../img/g/lamer2-2pn-d-058.jpg" alt="Gương vòm LED trên tủ lối vào, phản chiếu tủ giày gỗ – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
+<button type="button" aria-label="Phóng to ảnh 54"><img src="../../img/g/lamer2-2pn-d-059.jpg" alt="Góc ăn nhìn từ sofa, bàn chân vòm gỗ, băng ghế đệm cam, vách kính vòm – căn hộ Lamer 2" width="509" height="693" loading="lazy"></button>
 </div></div>
 <section><div class="wrap"><h2>Căn hộ khác tại Lamer 2</h2><div class="grid">
 <article class="pj" data-type="can-ho" id="lamer2-2pn-a">

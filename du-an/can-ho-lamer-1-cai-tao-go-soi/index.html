@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/can-ho-lamer-1-cai-tao-go-soi/#du-an", "name": "Căn hộ Lamer 1 · cải tạo tông kem và gỗ sồi", "description": "Lamer 1 là căn hộ cải tạo do Wovi Decor thiết kế và thi công, chuyển không gian cũ sang tông kem ấm kết hợp gỗ. Phòng khách đặt sofa vải kem chân gỗ sồi, bàn trà gỗ tự nhiên hình đám mây và kệ tivi trắng ốp lam có chân cầu. Tường dùng sơn hiệu ứng màu be, các hốc vòm trắng gắn kệ gỗ có đèn LED tạo điểm nhấn. Sàn gỗ ở phòng khách chuyển sang gạch bông hoa đen trắng ở lối vào và bếp bằng một đường cong mềm. Sảnh vào có tủ giày ốp lam trắng kèm ghế ngồi mang giày và hốc gỗ có đèn. Bếp chữ I gồm tủ trên trắng với cánh kính gân hình vòm, tủ dưới vân gỗ cánh khung, mặt đá trắng và gạch ốp trắng ô vuông. Góc ăn dùng đèn thả đĩa trắng nhiều tầng.", "url": "https://wovidecor.vn/du-an/can-ho-lamer-1-cai-tao-go-soi/", "image": ["https://wovidecor.vn/img/g/lamer1-cai-tao-001.jpg", "https://wovidecor.vn/img/g/lamer1-cai-tao-002.jpg", "https://wovidecor.vn/img/g/lamer1-cai-tao-003.jpg", "https://wovidecor.vn/img/g/lamer1-cai-tao-004.jpg", "https://wovidecor.vn/img/g/lamer1-cai-tao-005.jpg", "https://wovidecor.vn/img/g/lamer1-cai-tao-006.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}, "about": {"@type": "ApartmentComplex", "name": "Chung cư Lamer 1"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Chung cư Lamer 1", "item": "https://wovidecor.vn/du-an/can-ho-lamer-1/"}, {"@type": "ListItem", "position": 4, "name": "Lamer 1 · Căn hộ cải tạo tông kem và gỗ sồi"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>

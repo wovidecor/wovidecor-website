@@ -208,6 +208,15 @@ footer .logo{width:170px;margin-bottom:14px}
 .vid{margin:0}.vid .open{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;z-index:1}
 .vid figcaption{z-index:2;pointer-events:none}.vid figcaption a{pointer-events:auto;display:block;font-size:12.5px;opacity:.85;margin-top:4px}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.films.home{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.films,.films.home{grid-template-columns:repeat(2,1fr);gap:10px}}
+.film{margin:0;min-width:0}.film .frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#222}
+.film video,.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film .wait img{opacity:.55}
+.film .soon{position:absolute;left:10px;right:10px;bottom:12px;text-align:center;color:#FAF7F2;font-size:13px;background:rgba(20,28,21,.75);padding:8px}
+.film figcaption{padding:8px 2px;font-size:14px}.film figcaption a{display:block;font-size:12.5px;opacity:.75}
+#nguoi-sang-lap .btn{color:var(--cream)}
 .preview-note{background:var(--todo);text-align:center;font-size:13.5px;padding:6px 12px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://wovidecor.vn/du-an/nha-pho-40m2/#du-an", "name": "Nhà phố 40m²", "description": "Trên mảnh đất 40m², căn nhà phố được Wovi Decor thiết kế và thi công nội thất quanh chiếc cầu thang hở dầm thép đen, bậc gỗ dày, đón ánh sáng từ ô lấy sáng trên mái xuống tường xi măng. Mặt tiền trắng ốp gạch thông gió với ô cửa tròn và hốc vòm. Tầng trệt lát terrazzo, phòng khách có sofa nệm be, ghế gỗ lưng mây và bàn tròn gỗ trước bức tường sơn hiệu ứng xám; dưới gầm thang là cánh cửa vòm gỗ. Bếp chữ L cánh vân gỗ, mặt đá vân trắng, gạch lục giác và quầy bar chân thép nằm cạnh tường gạch trần treo nhiều chậu cây. Phòng ngủ dùng vách đầu giường gỗ, táp nổi và kệ treo; phòng tắm ốp gạch xương cá với gương tròn hắt sáng.", "url": "https://wovidecor.vn/du-an/nha-pho-40m2/", "image": ["https://wovidecor.vn/img/g/nha-pho-40m2-001.jpg", "https://wovidecor.vn/img/g/nha-pho-40m2-002.jpg", "https://wovidecor.vn/img/g/nha-pho-40m2-003.jpg", "https://wovidecor.vn/img/g/nha-pho-40m2-004.jpg", "https://wovidecor.vn/img/g/nha-pho-40m2-005.jpg", "https://wovidecor.vn/img/g/nha-pho-40m2-006.jpg"], "creator": {"@type": "LocalBusiness", "@id": "https://wovidecor.vn/#wovi", "name": "Wovi Decor", "url": "https://wovidecor.vn/", "telephone": "+84987468464", "image": "https://wovidecor.vn/brand/logo-brown.png", "address": {"@type": "PostalAddress", "streetAddress": "153 Thanh Niên", "addressLocality": "Phường Quy Nhơn Nam, Quy Nhơn", "addressCountry": "VN"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://wovidecor.vn/"}, {"@type": "ListItem", "position": 2, "name": "Dự án", "item": "https://wovidecor.vn/du-an.html"}, {"@type": "ListItem", "position": 3, "name": "Nhà phố, biệt thự, văn phòng", "item": "https://wovidecor.vn/du-an/nha-pho/"}, {"@type": "ListItem", "position": 4, "name": "Nhà phố 40m²"}]}]}</script>
@@ -221,8 +230,8 @@ footer .logo{width:170px;margin-bottom:14px}
    <ul id="menu">
     <li><a href="../../du-an.html" aria-current="page">Dự án</a></li>
     <li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li>
-    <li><a href="../../index.html#video">Phim công trình</a></li>
-    <li><a href="../../index.html#nguoi-sang-lap">Người sáng lập</a></li>
+    <li><a href="../../phim-cong-trinh/">Phim công trình</a></li>
+    <li><a href="../../nguoi-sang-lap/">Người sáng lập</a></li>
     <li><a href="../../index.html#hoi-dap">Hỏi đáp</a></li>
     <li><a href="../../index.html#lien-he">Liên hệ</a></li>
    </ul>
@@ -319,7 +328,7 @@ footer .logo{width:170px;margin-bottom:14px}
 <div class="pj-body"><p class="pj-facts">Nhà phố · 1PN</p><h3><a href="../../du-an/nha-pho-tay-son/">Nhà phố Tây Sơn</a></h3><p class="pj-desc">Gỗ tần bì xuyên suốt, kệ tivi uốn cong thành tủ cánh mây.</p></div>
 </article>
 <article class="pj" data-type="nha-pho" id="nha-ngo-thoi-nhiem-2pn">
-<a class="pj-media" href="../../du-an/nha-pho-ngo-thoi-nhiem/" aria-label="Xem dự án Nhà Ngô Thời Nhiệm"><img src="../../img/nha-ngo-thoi-nhiem-2pn-1.jpg" alt="Phòng ngủ với tủ áo trắng, bàn nổi và bàn cửa sổ – Nhà Ngô Thời Nhiệm" width="1400" height="933" loading="lazy"><span class="cnt">60 ảnh</span></a>
+<a class="pj-media" href="../../du-an/nha-pho-ngo-thoi-nhiem/" aria-label="Xem dự án Nhà Ngô Thời Nhiệm"><img src="../../img/nha-ngo-thoi-nhiem-2pn-1.jpg" alt="Phòng ngủ với tủ áo trắng, bàn nổi và bàn cửa sổ – Nhà Ngô Thời Nhiệm" width="1400" height="933" loading="lazy"><span class="cnt">57 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Nhà phố · 2PN</p><h3><a href="../../du-an/nha-pho-ngo-thoi-nhiem/">Nhà Ngô Thời Nhiệm</a></h3><p class="pj-desc">Gác ngủ gỗ tận dụng chiều cao, bên dưới là giường có hộc kéo.</p></div>
 </article>
 </div><p class="more-link"><a class="btn-more" href="../../du-an/nha-pho/">Xem tất cả</a></p></div></section>
