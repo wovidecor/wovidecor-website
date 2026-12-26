@@ -204,10 +204,20 @@ footer .logo{width:170px;margin-bottom:14px}
 .filter a:hover{background:var(--card)}
 .filter a[aria-current=page]{background:var(--deep);color:var(--cream)}
 .filter a span{opacity:.6;font-size:13px}
-@media(max-width:860px){.layout{grid-template-columns:1fr;gap:0}
-.filter{position:static;max-height:none;margin-top:20px;min-width:0}
-.filter ul{display:flex;gap:8px;overflow-x:auto;border:0;margin-bottom:14px;padding-bottom:6px}
-.filter a{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--card)}}
+.flt-cb,.flt-btn{display:none}
+@media(max-width:860px){.layout{grid-template-columns:minmax(0,1fr);gap:0}
+.layout section{padding-top:8px}
+.filter{position:static;max-height:none;overflow:visible;margin-top:20px;min-width:0}
+.filter ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border:0;margin:0 0 20px}
+.filter ul.all{grid-template-columns:1fr}
+.filter li{min-width:0}
+.filter a{height:100%;min-height:48px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);line-height:1.3}
+.filter a span{flex:none}
+.flt-cb{display:block;position:absolute;opacity:0;width:1px;height:1px}
+.flt-btn{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:12px 16px;border-radius:12px;background:var(--deep);color:var(--cream);cursor:pointer;margin-bottom:12px}
+.flt-btn em{font-style:normal;flex:none;font-size:14px;border:1px solid currentColor;border-radius:999px;padding:4px 12px}
+.flt-cb:focus-visible+.flt-btn{outline:2px solid var(--wood);outline-offset:2px}
+.flt-cb:not(:checked)~.flt-body{display:none}}
 .crumb{font-size:13.5px;color:var(--soft);margin:0 0 18px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .crumb li+li::before{content:"/";margin-right:8px;opacity:.5}
 .pjhead{padding:36px 0 30px}.pjhead h1{font-size:clamp(34px,5vw,56px)}
@@ -259,10 +269,10 @@ footer .logo{width:170px;margin-bottom:14px}
 </header>
 <main id="top">
 <section class="subhead"><div class="wrap"><ol class="crumb"><li><a href="../../index.html">Trang chủ</a></li><li><a href="../../thiet-ke-3d/">Thiết kế 3D</a></li><li aria-current="page">Spa, làm đẹp, workshop</li></ol><p class="eyebrow">Phối cảnh 3D</p><h1>Thiết kế 3D spa, làm đẹp, workshop</h1><p class="lead">7 phương án thiết kế 3D của Wovi Decor, mới nhất ở trên cùng. Đây là phối cảnh, chưa phải ảnh công trình hoàn thiện.</p></div></section><div class="wrap layout"><aside class="filter" aria-label="Lọc thiết kế 3D">
-<ul><li><a href="../../thiet-ke-3d/">Tất cả thiết kế <span>128</span></a></li></ul>
+<input type="checkbox" id="flt" class="flt-cb"><label for="flt" class="flt-btn"><span>Đang xem: <b>Spa, làm đẹp, workshop</b></span><em>Đổi ▾</em></label><div class="flt-body"><ul class="all"><li><a href="../../thiet-ke-3d/">Tất cả thiết kế <span>128</span></a></li></ul>
 <h2>Theo chung cư</h2><ul><li><a href="../../thiet-ke-3d/can-ho-lamer-2/">Lamer 2 <span>19</span></a></li><li><a href="../../thiet-ke-3d/can-ho-iec-long-van/">IEC Long Vân <span>7</span></a></li><li><a href="../../thiet-ke-3d/can-ho-solrise/">Solrise <span>6</span></a></li><li><a href="../../thiet-ke-3d/can-ho-an-phu-thinh/">An Phú Thịnh <span>5</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-anh-gia-lai/">Hoàng Anh Gia Lai <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-ecolife/">Ecolife <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-calla/">Calla <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-marina-home/">Marina Home <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-van-thu/">Hoàng Văn Thụ <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-sailing/">Sailing <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-lamer-1/">Lamer 1 <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-flc-sea-tower/">FLC Sea Tower <span>1</span></a></li></ul>
 <h2>Công trình khác</h2><ul><li><a href="../../thiet-ke-3d/nha-pho/">Nhà phố, nhà ở <span>36</span></a></li><li><a href="../../thiet-ke-3d/ca-phe-nha-hang/">Cà phê, nhà hàng <span>20</span></a></li><li><a href="../../thiet-ke-3d/homestay/">Homestay <span>7</span></a></li><li><a href="../../thiet-ke-3d/cua-hang/">Cửa hàng <span>5</span></a></li><li><a href="../../thiet-ke-3d/spa-workshop/" aria-current="page">Spa, làm đẹp, workshop <span>7</span></a></li><li><a href="../../thiet-ke-3d/can-ho-khac/">Căn hộ nơi khác <span>2</span></a></li></ul>
-</aside><div style="min-width:0"><section><div class="wrap"><div class="grid"><article class="pj"><a class="pj-media" href="../../thiet-ke-3d/huong-spring-beauty-academy-quy-nhon-nam/" aria-label="Xem thiết kế Hương Spring Beauty &amp; Academy"><img src="../../thiet-ke-3d/spa-huong-spring/03.jpg" alt="Phối cảnh 3D spa – Hương Spring Beauty &amp; Academy, ảnh 1" width="1027" height="1027" loading="lazy"><span class="cnt">26 ảnh</span></a>
+</div></aside><div style="min-width:0"><section><div class="wrap"><div class="grid"><article class="pj"><a class="pj-media" href="../../thiet-ke-3d/huong-spring-beauty-academy-quy-nhon-nam/" aria-label="Xem thiết kế Hương Spring Beauty &amp; Academy"><img src="../../thiet-ke-3d/spa-huong-spring/03.jpg" alt="Phối cảnh 3D spa – Hương Spring Beauty &amp; Academy, ảnh 1" width="1027" height="1027" loading="lazy"><span class="cnt">26 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 09/2026</p><h3><a href="../../thiet-ke-3d/huong-spring-beauty-academy-quy-nhon-nam/">Hương Spring Beauty &amp; Academy</a></h3><p class="pj-desc">Spa · Quy Nhơn Nam</p></div></article>
 <article class="pj"><a class="pj-media" href="../../thiet-ke-3d/workshop-cai-tao-khong-gian-workshop-40m2/" aria-label="Xem thiết kế Cải tạo không gian workshop"><img src="../../thiet-ke-3d/cai-tao-workshop/03.jpg" alt="Phối cảnh 3D workshop 40m² – Cải tạo không gian workshop, ảnh 1" width="988" height="989" loading="lazy"><span class="cnt">8 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 09/2026</p><h3><a href="../../thiet-ke-3d/workshop-cai-tao-khong-gian-workshop-40m2/">Cải tạo không gian workshop</a></h3><p class="pj-desc">Workshop 40m²</p></div></article>

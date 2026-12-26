@@ -204,10 +204,20 @@ footer .logo{width:170px;margin-bottom:14px}
 .filter a:hover{background:var(--card)}
 .filter a[aria-current=page]{background:var(--deep);color:var(--cream)}
 .filter a span{opacity:.6;font-size:13px}
-@media(max-width:860px){.layout{grid-template-columns:1fr;gap:0}
-.filter{position:static;max-height:none;margin-top:20px;min-width:0}
-.filter ul{display:flex;gap:8px;overflow-x:auto;border:0;margin-bottom:14px;padding-bottom:6px}
-.filter a{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--card)}}
+.flt-cb,.flt-btn{display:none}
+@media(max-width:860px){.layout{grid-template-columns:minmax(0,1fr);gap:0}
+.layout section{padding-top:8px}
+.filter{position:static;max-height:none;overflow:visible;margin-top:20px;min-width:0}
+.filter ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border:0;margin:0 0 20px}
+.filter ul.all{grid-template-columns:1fr}
+.filter li{min-width:0}
+.filter a{height:100%;min-height:48px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);line-height:1.3}
+.filter a span{flex:none}
+.flt-cb{display:block;position:absolute;opacity:0;width:1px;height:1px}
+.flt-btn{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:12px 16px;border-radius:12px;background:var(--deep);color:var(--cream);cursor:pointer;margin-bottom:12px}
+.flt-btn em{font-style:normal;flex:none;font-size:14px;border:1px solid currentColor;border-radius:999px;padding:4px 12px}
+.flt-cb:focus-visible+.flt-btn{outline:2px solid var(--wood);outline-offset:2px}
+.flt-cb:not(:checked)~.flt-body{display:none}}
 .crumb{font-size:13.5px;color:var(--soft);margin:0 0 18px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .crumb li+li::before{content:"/";margin-right:8px;opacity:.5}
 .pjhead{padding:36px 0 30px}.pjhead h1{font-size:clamp(34px,5vw,56px)}
@@ -260,10 +270,10 @@ footer .logo{width:170px;margin-bottom:14px}
 <main id="top">
 <section class="subhead"><div class="wrap"><ol class="crumb"><li><a href="../../index.html">Trang chủ</a></li><li><a href="../../du-an.html">Dự án</a></li><li aria-current="page">Căn hộ khác</li></ol><p class="eyebrow">Dự án</p><h1>Nội thất căn hộ khác</h1><p class="lead">1 công trình do Wovi Decor thiết kế và thi công. Bấm vào từng dự án để xem ảnh thật.</p></div></section>
 <div class="wrap layout"><aside class="filter" aria-label="Lọc dự án">
-<ul><li><a href="../../du-an.html">Tất cả dự án <span>67</span></a></li></ul>
+<input type="checkbox" id="flt" class="flt-cb"><label for="flt" class="flt-btn"><span>Đang xem: <b>Căn hộ khác</b></span><em>Đổi ▾</em></label><div class="flt-body"><ul class="all"><li><a href="../../du-an.html">Tất cả dự án <span>67</span></a></li></ul>
 <h2>Theo chung cư</h2><ul><li><a href="../../du-an/can-ho-lamer-2/">Lamer 2 <span>9</span></a></li><li><a href="../../du-an/can-ho-flc-sea-tower/">FLC Sea Tower <span>5</span></a></li><li><a href="../../du-an/can-ho-an-phu-thinh/">An Phú Thịnh <span>3</span></a></li><li><a href="../../du-an/can-ho-hoang-van-thu/">Hoàng Văn Thụ <span>3</span></a></li><li><a href="../../du-an/can-ho-iec-long-van/">IEC Long Vân <span>3</span></a></li><li><a href="../../du-an/can-ho-hoang-anh-gia-lai/">Hoàng Anh Gia Lai <span>2</span></a></li><li><a href="../../du-an/can-ho-lamer-1/">Lamer 1 <span>2</span></a></li><li><a href="../../du-an/can-ho-ecolife/">Ecolife <span>2</span></a></li><li><a href="../../du-an/can-ho-altara/">Altara <span>1</span></a></li><li><a href="../../du-an/can-ho-calla/">Calla <span>1</span></a></li></ul>
 <h2>Công trình khác</h2><ul><li><a href="../../du-an/can-ho-khac/" aria-current="page">Căn hộ khác <span>1</span></a></li><li><a href="../../du-an/nha-pho/">Nhà phố, biệt thự, văn phòng <span>14</span></a></li><li><a href="../../du-an/ca-phe-homestay-spa/">Cà phê, homestay, spa <span>21</span></a></li></ul>
-</aside><div style="min-width:0"><section id="can-ho-khac"><div class="wrap"><div class="grid">
+</div></aside><div style="min-width:0"><section id="can-ho-khac"><div class="wrap"><div class="grid">
 <article class="pj" data-type="can-ho" id="phuoc-hai-2pn-nha-trang">
 <a class="pj-media" href="../../du-an/can-ho-phuoc-hai-nha-trang-2pn/" aria-label="Xem dự án Phước Hải · Căn 2PN Nha Trang"><img src="../../img/g/phuoc-hai-2pn-nha-trang-001.jpg" alt="Cận kệ gỗ treo, giỏ cói, búp bê, bình xanh – Phước Hải · Căn 2PN Nha Trang" width="525" height="693" loading="lazy"><span class="cnt">42 ảnh</span></a>
 <div class="pj-body"><p class="pj-facts">Căn hộ · 2PN · Nha Trang</p><h3><a href="../../du-an/can-ho-phuoc-hai-nha-trang-2pn/">Phước Hải · Căn 2PN Nha Trang</a></h3><p class="pj-desc">Căn hộ Nha Trang với sofa da cam, kệ gỗ treo, bếp tủ kính gân đèn LED và ghế mây.</p></div>
