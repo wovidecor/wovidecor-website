@@ -174,6 +174,25 @@ footer .logo{width:170px;margin-bottom:14px}
 #du-an-fnb,#ca-phe-homestay-spa{padding-top:0}
 .subhead{padding:120px 0 10px}.subhead h1{margin:6px 0 10px}
 .jump{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px}.jump a{font-weight:500}
+.gal{position:relative;margin:8px 0 28px}
+.gal .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#efe8da}
+.gal .track::-webkit-scrollbar{display:none}
+.gal .slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:4/3;max-height:78vh;padding:0;border:0;background:none;cursor:zoom-in}
+.gal .slide img{width:100%;height:100%;object-fit:contain;display:block}
+.gal .arrow{position:absolute;top:calc(50% - 46px);width:44px;height:44px;border:0;border-radius:50%;background:rgba(250,247,242,.9);color:#2C3E2D;font-size:28px;line-height:1;cursor:pointer}
+.gal .arrow.prev{left:10px}.gal .arrow.next{right:10px}
+.gal .thumbs{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.gal .thumbs button{width:72px;height:56px;padding:0;border:2px solid transparent;background:none;cursor:pointer;opacity:.65}
+.gal .thumbs button[aria-current=true]{border-color:#8B7355;opacity:1}
+.gal .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.d3{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px;padding-bottom:56px}
+@media(max-width:820px){.d3{grid-template-columns:1fr;gap:20px}}
+.d3 h2{margin:22px 0 8px;font-size:26px}
+.d3 .keys{font-size:13px;opacity:.75;overflow-wrap:anywhere}
+.d3-facts{margin:0;align-self:start;border-top:1px solid #8A9A7B}
+.d3-facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid rgba(138,154,123,.5)}
+.d3-facts dt{opacity:.7}.d3-facts dd{margin:0;text-align:right}
+.more3d{padding-bottom:80px}
 .pj-media{text-decoration:none}
 .pj h3 a{text-decoration:none}.pj h3 a:hover{color:var(--wood)}
 .layout{display:grid;grid-template-columns:240px 1fr;gap:36px;align-items:start;padding-bottom:80px}
@@ -243,21 +262,20 @@ footer .logo{width:170px;margin-bottom:14px}
 <ul><li><a href="../../thiet-ke-3d/">Tất cả thiết kế <span>128</span></a></li></ul>
 <h2>Theo chung cư</h2><ul><li><a href="../../thiet-ke-3d/can-ho-lamer-2/">Lamer 2 <span>19</span></a></li><li><a href="../../thiet-ke-3d/can-ho-iec-long-van/">IEC Long Vân <span>7</span></a></li><li><a href="../../thiet-ke-3d/can-ho-solrise/">Solrise <span>6</span></a></li><li><a href="../../thiet-ke-3d/can-ho-an-phu-thinh/">An Phú Thịnh <span>5</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-anh-gia-lai/">Hoàng Anh Gia Lai <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-ecolife/">Ecolife <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-calla/">Calla <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-marina-home/">Marina Home <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-van-thu/">Hoàng Văn Thụ <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-sailing/">Sailing <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-lamer-1/">Lamer 1 <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-flc-sea-tower/">FLC Sea Tower <span>1</span></a></li></ul>
 <h2>Công trình khác</h2><ul><li><a href="../../thiet-ke-3d/nha-pho/">Nhà phố, nhà ở <span>36</span></a></li><li><a href="../../thiet-ke-3d/ca-phe-nha-hang/">Cà phê, nhà hàng <span>20</span></a></li><li><a href="../../thiet-ke-3d/homestay/">Homestay <span>7</span></a></li><li><a href="../../thiet-ke-3d/cua-hang/">Cửa hàng <span>5</span></a></li><li><a href="../../thiet-ke-3d/spa-workshop/" aria-current="page">Spa, làm đẹp, workshop <span>7</span></a></li><li><a href="../../thiet-ke-3d/can-ho-khac/">Căn hộ nơi khác <span>2</span></a></li></ul>
-</aside><div style="min-width:0"><section><div class="wrap"><div class="grid"><article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Hương Spring Beauty &amp; Academy"><img src="../../thiet-ke-3d/spa-huong-spring/01.jpg" alt="Phối cảnh 3D Hương Spring Beauty &amp; Academy – Spa · Quy Nhơn Nam" width="887" height="887" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 09/2026</p><h3>Hương Spring Beauty &amp; Academy</h3><p class="pj-desc">Spa · Quy Nhơn Nam</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Cải tạo không gian workshop"><img src="../../thiet-ke-3d/cai-tao-workshop/01.jpg" alt="Phối cảnh 3D Cải tạo không gian workshop – Workshop 40m²" width="886" height="886" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 09/2026</p><h3>Cải tạo không gian workshop</h3><p class="pj-desc">Workshop 40m²</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Hương Vi Spa"><img src="../../thiet-ke-3d/huong-vi-spa/01.jpg" alt="Phối cảnh 3D Hương Vi Spa – Spa 100m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 06/2025</p><h3>Hương Vi Spa</h3><p class="pj-desc">Spa 100m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Mai Mai Beauty Spa"><img src="../../thiet-ke-3d/mai-mai-beauty-spa/01.jpg" alt="Phối cảnh 3D Mai Mai Beauty Spa – Spa 160m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 11/2024</p><h3>Mai Mai Beauty Spa</h3><p class="pj-desc">Spa 160m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Du Nhiên Spa dưỡng sinh"><img src="../../thiet-ke-3d/du-nhien-spa-duong-sinh/01.jpg" alt="Phối cảnh 3D Du Nhiên Spa dưỡng sinh – Spa 82,5m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 08/2024</p><h3>Du Nhiên Spa dưỡng sinh</h3><p class="pj-desc">Spa 82,5m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Gee Bee Beauty"><img src="../../thiet-ke-3d/gee-bee-beauty/01.jpg" alt="Phối cảnh 3D Gee Bee Beauty – Spa, làm đẹp 45m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 08/2024</p><h3>Gee Bee Beauty</h3><p class="pj-desc">Spa, làm đẹp 45m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Duyên Trần Nails Room"><img src="../../thiet-ke-3d/duyen-tran-nails-room/01.jpg" alt="Phối cảnh 3D Duyên Trần Nails Room – Tiệm nails 30m² · Quy Nhơn" width="900" height="586" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 05/2024</p><h3>Duyên Trần Nails Room</h3><p class="pj-desc">Tiệm nails 30m² · Quy Nhơn</p></div></article></div></div></section></div></div><dialog class="viewer" id="vw" aria-label="Xem ảnh"><img id="vw-img" alt="">
-<div class="bar"><button type="button" id="vw-prev">‹ Trước</button><span id="vw-n"></span><button type="button" id="vw-next">Sau ›</button><button type="button" id="vw-x">Đóng ✕</button></div></dialog>
+</aside><div style="min-width:0"><section><div class="wrap"><div class="grid"><article class="pj"><a class="pj-media" href="../../thiet-ke-3d/huong-spring-beauty-academy-quy-nhon-nam/" aria-label="Xem thiết kế Hương Spring Beauty &amp; Academy"><img src="../../thiet-ke-3d/spa-huong-spring/01.jpg" alt="Phối cảnh 3D spa – Hương Spring Beauty &amp; Academy, ảnh 1" width="887" height="887" loading="lazy"><span class="cnt">4 ảnh</span></a>
+<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 09/2026</p><h3><a href="../../thiet-ke-3d/huong-spring-beauty-academy-quy-nhon-nam/">Hương Spring Beauty &amp; Academy</a></h3><p class="pj-desc">Spa · Quy Nhơn Nam</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/workshop-cai-tao-khong-gian-workshop-40m2/" aria-label="Xem thiết kế Cải tạo không gian workshop"><img src="../../thiet-ke-3d/cai-tao-workshop/01.jpg" alt="Phối cảnh 3D workshop 40m² – Cải tạo không gian workshop, ảnh 1" width="886" height="886" loading="lazy"><span class="cnt">4 ảnh</span></a>
+<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 09/2026</p><h3><a href="../../thiet-ke-3d/workshop-cai-tao-khong-gian-workshop-40m2/">Cải tạo không gian workshop</a></h3><p class="pj-desc">Workshop 40m²</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/huong-vi-spa-100m2-quy-nhon/" aria-label="Xem thiết kế Hương Vi Spa"><img src="../../thiet-ke-3d/huong-vi-spa/01.jpg" alt="Phối cảnh 3D spa 100m² – Hương Vi Spa" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 06/2025</p><h3><a href="../../thiet-ke-3d/huong-vi-spa-100m2-quy-nhon/">Hương Vi Spa</a></h3><p class="pj-desc">Spa 100m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/mai-mai-beauty-spa-160m2-quy-nhon/" aria-label="Xem thiết kế Mai Mai Beauty Spa"><img src="../../thiet-ke-3d/mai-mai-beauty-spa/01.jpg" alt="Phối cảnh 3D spa 160m² – Mai Mai Beauty Spa" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 11/2024</p><h3><a href="../../thiet-ke-3d/mai-mai-beauty-spa-160m2-quy-nhon/">Mai Mai Beauty Spa</a></h3><p class="pj-desc">Spa 160m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/du-nhien-spa-duong-sinh-82-5m2-quy-nhon/" aria-label="Xem thiết kế Du Nhiên Spa dưỡng sinh"><img src="../../thiet-ke-3d/du-nhien-spa-duong-sinh/01.jpg" alt="Phối cảnh 3D spa 82,5m² – Du Nhiên Spa dưỡng sinh" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 08/2024</p><h3><a href="../../thiet-ke-3d/du-nhien-spa-duong-sinh-82-5m2-quy-nhon/">Du Nhiên Spa dưỡng sinh</a></h3><p class="pj-desc">Spa 82,5m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/gee-bee-beauty-45m2-quy-nhon/" aria-label="Xem thiết kế Gee Bee Beauty"><img src="../../thiet-ke-3d/gee-bee-beauty/01.jpg" alt="Phối cảnh 3D spa, làm đẹp 45m² – Gee Bee Beauty" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 08/2024</p><h3><a href="../../thiet-ke-3d/gee-bee-beauty-45m2-quy-nhon/">Gee Bee Beauty</a></h3><p class="pj-desc">Spa, làm đẹp 45m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/duyen-tran-nails-room-30m2-quy-nhon/" aria-label="Xem thiết kế Duyên Trần Nails Room"><img src="../../thiet-ke-3d/duyen-tran-nails-room/01.jpg" alt="Phối cảnh 3D tiệm nails 30m² – Duyên Trần Nails Room, ảnh 1" width="900" height="586" loading="lazy"><span class="cnt">2 ảnh</span></a>
+<div class="pj-body"><p class="pj-facts">3D · Spa, làm đẹp, workshop · 05/2024</p><h3><a href="../../thiet-ke-3d/duyen-tran-nails-room-30m2-quy-nhon/">Duyên Trần Nails Room</a></h3><p class="pj-desc">Tiệm nails 30m² · Quy Nhơn</p></div></article></div></div></section></div></div>
 </main>
 <footer id="lien-he">
  <div class="wrap">
@@ -289,14 +307,6 @@ footer .logo{width:170px;margin-bottom:14px}
 <script>
 {const mb=document.querySelector('.menu-btn'),menu=document.querySelector('#menu');
 mb.addEventListener('click',()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)});}
-</script>
-<script>
-{const b=[...document.querySelectorAll('.shots button,button.pj-media')],v=document.querySelector('#vw'),im=document.querySelector('#vw-img'),n=document.querySelector('#vw-n');let k=0;
-const show=j=>{k=(j+b.length)%b.length;const s=b[k].querySelector('img');im.src=s.src;im.alt=s.alt;n.textContent=(k+1)+' / '+b.length};
-b.forEach((x,i)=>x.addEventListener('click',()=>{show(i);v.showModal()}));
-document.querySelector('#vw-prev').onclick=()=>show(k-1);document.querySelector('#vw-next').onclick=()=>show(k+1);document.querySelector('#vw-x').onclick=()=>v.close();
-v.addEventListener('click',e=>{if(e.target===v)v.close()});
-v.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});}
 </script>
 </body>
 </html>

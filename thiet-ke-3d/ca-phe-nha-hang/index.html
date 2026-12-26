@@ -174,6 +174,25 @@ footer .logo{width:170px;margin-bottom:14px}
 #du-an-fnb,#ca-phe-homestay-spa{padding-top:0}
 .subhead{padding:120px 0 10px}.subhead h1{margin:6px 0 10px}
 .jump{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px}.jump a{font-weight:500}
+.gal{position:relative;margin:8px 0 28px}
+.gal .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#efe8da}
+.gal .track::-webkit-scrollbar{display:none}
+.gal .slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:4/3;max-height:78vh;padding:0;border:0;background:none;cursor:zoom-in}
+.gal .slide img{width:100%;height:100%;object-fit:contain;display:block}
+.gal .arrow{position:absolute;top:calc(50% - 46px);width:44px;height:44px;border:0;border-radius:50%;background:rgba(250,247,242,.9);color:#2C3E2D;font-size:28px;line-height:1;cursor:pointer}
+.gal .arrow.prev{left:10px}.gal .arrow.next{right:10px}
+.gal .thumbs{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.gal .thumbs button{width:72px;height:56px;padding:0;border:2px solid transparent;background:none;cursor:pointer;opacity:.65}
+.gal .thumbs button[aria-current=true]{border-color:#8B7355;opacity:1}
+.gal .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.d3{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px;padding-bottom:56px}
+@media(max-width:820px){.d3{grid-template-columns:1fr;gap:20px}}
+.d3 h2{margin:22px 0 8px;font-size:26px}
+.d3 .keys{font-size:13px;opacity:.75;overflow-wrap:anywhere}
+.d3-facts{margin:0;align-self:start;border-top:1px solid #8A9A7B}
+.d3-facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid rgba(138,154,123,.5)}
+.d3-facts dt{opacity:.7}.d3-facts dd{margin:0;text-align:right}
+.more3d{padding-bottom:80px}
 .pj-media{text-decoration:none}
 .pj h3 a{text-decoration:none}.pj h3 a:hover{color:var(--wood)}
 .layout{display:grid;grid-template-columns:240px 1fr;gap:36px;align-items:start;padding-bottom:80px}
@@ -243,47 +262,46 @@ footer .logo{width:170px;margin-bottom:14px}
 <ul><li><a href="../../thiet-ke-3d/">Tất cả thiết kế <span>128</span></a></li></ul>
 <h2>Theo chung cư</h2><ul><li><a href="../../thiet-ke-3d/can-ho-lamer-2/">Lamer 2 <span>19</span></a></li><li><a href="../../thiet-ke-3d/can-ho-iec-long-van/">IEC Long Vân <span>7</span></a></li><li><a href="../../thiet-ke-3d/can-ho-solrise/">Solrise <span>6</span></a></li><li><a href="../../thiet-ke-3d/can-ho-an-phu-thinh/">An Phú Thịnh <span>5</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-anh-gia-lai/">Hoàng Anh Gia Lai <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-ecolife/">Ecolife <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-calla/">Calla <span>3</span></a></li><li><a href="../../thiet-ke-3d/can-ho-marina-home/">Marina Home <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-hoang-van-thu/">Hoàng Văn Thụ <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-sailing/">Sailing <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-lamer-1/">Lamer 1 <span>1</span></a></li><li><a href="../../thiet-ke-3d/can-ho-flc-sea-tower/">FLC Sea Tower <span>1</span></a></li></ul>
 <h2>Công trình khác</h2><ul><li><a href="../../thiet-ke-3d/nha-pho/">Nhà phố, nhà ở <span>36</span></a></li><li><a href="../../thiet-ke-3d/ca-phe-nha-hang/" aria-current="page">Cà phê, nhà hàng <span>20</span></a></li><li><a href="../../thiet-ke-3d/homestay/">Homestay <span>7</span></a></li><li><a href="../../thiet-ke-3d/cua-hang/">Cửa hàng <span>5</span></a></li><li><a href="../../thiet-ke-3d/spa-workshop/">Spa, làm đẹp, workshop <span>7</span></a></li><li><a href="../../thiet-ke-3d/can-ho-khac/">Căn hộ nơi khác <span>2</span></a></li></ul>
-</aside><div style="min-width:0"><section><div class="wrap"><div class="grid"><article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Ngày Bình Yên Coffee &amp; Kids Garden"><img src="../../thiet-ke-3d/ngay-binh-yen-coffee-kids-garden/01.jpg" alt="Phối cảnh 3D Ngày Bình Yên Coffee &amp; Kids Garden – Cà phê 600m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 10/2025</p><h3>Ngày Bình Yên Coffee &amp; Kids Garden</h3><p class="pj-desc">Cà phê 600m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Hẹn Ở Đây Coffee &amp; Bakery"><img src="../../thiet-ke-3d/hen-o-day-coffee-bakery/01.jpg" alt="Phối cảnh 3D Hẹn Ở Đây Coffee &amp; Bakery – Cà phê, tiệm bánh · Tuy Hòa" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 10/2025</p><h3>Hẹn Ở Đây Coffee &amp; Bakery</h3><p class="pj-desc">Cà phê, tiệm bánh · Tuy Hòa</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Lối Xưa Cà Phê"><img src="../../thiet-ke-3d/loi-xua-ca-phe/01.jpg" alt="Phối cảnh 3D Lối Xưa Cà Phê – Cà phê · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 09/2025</p><h3>Lối Xưa Cà Phê</h3><p class="pj-desc">Cà phê · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Tropical Coffee Shop"><img src="../../thiet-ke-3d/tropical-coffee-shop/01.jpg" alt="Phối cảnh 3D Tropical Coffee Shop – Cà phê · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 07/2025</p><h3>Tropical Coffee Shop</h3><p class="pj-desc">Cà phê · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Gió Biển The View’s Coffee"><img src="../../thiet-ke-3d/gio-bien-the-view-s-coffee/01.jpg" alt="Phối cảnh 3D Gió Biển The View’s Coffee – Cà phê · Sông Cầu" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 07/2025</p><h3>Gió Biển The View’s Coffee</h3><p class="pj-desc">Cà phê · Sông Cầu</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Hoshi Coffee"><img src="../../thiet-ke-3d/hoshi-coffee/01.jpg" alt="Phối cảnh 3D Hoshi Coffee – Cà phê 192m² · An Nhơn" width="675" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 03/2025</p><h3>Hoshi Coffee</h3><p class="pj-desc">Cà phê 192m² · An Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Nâu Coffee"><img src="../../thiet-ke-3d/nau-coffee/01.jpg" alt="Phối cảnh 3D Nâu Coffee – Cà phê 180m² · Krông Pa, Gia Lai" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 02/2025</p><h3>Nâu Coffee</h3><p class="pj-desc">Cà phê 180m² · Krông Pa, Gia Lai</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Linh Coffee"><img src="../../thiet-ke-3d/linh-coffee/01.jpg" alt="Phối cảnh 3D Linh Coffee – Cà phê 100m² · Tuy Hòa" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 10/2024</p><h3>Linh Coffee</h3><p class="pj-desc">Cà phê 100m² · Tuy Hòa</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Mùa Rêu Coffee &amp; Bistro"><img src="../../thiet-ke-3d/mua-reu-coffee-bistro/01.jpg" alt="Phối cảnh 3D Mùa Rêu Coffee &amp; Bistro – Cà phê 130m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 10/2024</p><h3>Mùa Rêu Coffee &amp; Bistro</h3><p class="pj-desc">Cà phê 130m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh T-Tea Coffee"><img src="../../thiet-ke-3d/t-tea-coffee/01.jpg" alt="Phối cảnh 3D T-Tea Coffee – Cà phê 110m² · Tuy Hòa" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 09/2024</p><h3>T-Tea Coffee</h3><p class="pj-desc">Cà phê 110m² · Tuy Hòa</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Aroma Coffee"><img src="../../thiet-ke-3d/aroma-coffee/01.jpg" alt="Phối cảnh 3D Aroma Coffee – Cà phê 135m² · Tuy Phước" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 08/2024</p><h3>Aroma Coffee</h3><p class="pj-desc">Cà phê 135m² · Tuy Phước</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Như Cà Phê"><img src="../../thiet-ke-3d/nhu-ca-phe/01.jpg" alt="Phối cảnh 3D Như Cà Phê – Cà phê 218m² · Bình Dương, Phù Mỹ" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 08/2024</p><h3>Như Cà Phê</h3><p class="pj-desc">Cà phê 218m² · Bình Dương, Phù Mỹ</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Roman European Coffee"><img src="../../thiet-ke-3d/roman-european-coffee/01.jpg" alt="Phối cảnh 3D Roman European Coffee – Cà phê 110m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 07/2024</p><h3>Roman European Coffee</h3><p class="pj-desc">Cà phê 110m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Cà phê Tiệm Nhà Ong"><img src="../../thiet-ke-3d/ca-phe-tiem-nha-ong/01.jpg" alt="Phối cảnh 3D Cà phê Tiệm Nhà Ong – Cà phê 145m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 06/2024</p><h3>Cà phê Tiệm Nhà Ong</h3><p class="pj-desc">Cà phê 145m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Milano View Đồng"><img src="../../thiet-ke-3d/milano-view-dong/01.jpg" alt="Phối cảnh 3D Milano View Đồng – Cà phê 70m² · An Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 06/2024</p><h3>Milano View Đồng</h3><p class="pj-desc">Cà phê 70m² · An Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Khánh Cafe &amp; Trà sữa"><img src="../../thiet-ke-3d/khanh-cafe-tra-sua/01.jpg" alt="Phối cảnh 3D Khánh Cafe &amp; Trà sữa – Cà phê, trà sữa 19m² · Quy Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 06/2024</p><h3>Khánh Cafe &amp; Trà sữa</h3><p class="pj-desc">Cà phê, trà sữa 19m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Nhà hàng Champ"><img src="../../thiet-ke-3d/nha-hang-champ/01.jpg" alt="Phối cảnh 3D Nhà hàng Champ – Nhà hàng 180m² · Phù Cát" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 06/2024</p><h3>Nhà hàng Champ</h3><p class="pj-desc">Nhà hàng 180m² · Phù Cát</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Garden Coffee"><img src="../../thiet-ke-3d/garden-coffee/01.jpg" alt="Phối cảnh 3D Garden Coffee – Cà phê 220m² · An Nhơn" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 05/2024</p><h3>Garden Coffee</h3><p class="pj-desc">Cà phê 220m² · An Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Nhà hàng Pizza Ông Tây"><img src="../../thiet-ke-3d/nha-hang-pizza-ong-tay/01.jpg" alt="Phối cảnh 3D Nhà hàng Pizza Ông Tây – Nhà hàng 134m² · Quy Nhơn" width="900" height="720" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 05/2024</p><h3>Nhà hàng Pizza Ông Tây</h3><p class="pj-desc">Nhà hàng 134m² · Quy Nhơn</p></div></article>
-<article class="pj"><button type="button" class="pj-media" aria-label="Phóng to phối cảnh Celia Coffee &amp; Kids Zone"><img src="../../thiet-ke-3d/celia-coffee-kids-zone/01.jpg" alt="Phối cảnh 3D Celia Coffee &amp; Kids Zone – Cà phê 300m²" width="900" height="900" loading="lazy"></button>
-<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 04/2024</p><h3>Celia Coffee &amp; Kids Zone</h3><p class="pj-desc">Cà phê 300m²</p></div></article></div></div></section></div></div><dialog class="viewer" id="vw" aria-label="Xem ảnh"><img id="vw-img" alt="">
-<div class="bar"><button type="button" id="vw-prev">‹ Trước</button><span id="vw-n"></span><button type="button" id="vw-next">Sau ›</button><button type="button" id="vw-x">Đóng ✕</button></div></dialog>
+</aside><div style="min-width:0"><section><div class="wrap"><div class="grid"><article class="pj"><a class="pj-media" href="../../thiet-ke-3d/ngay-binh-yen-coffee-kids-garden-600m2-quy-nhon/" aria-label="Xem thiết kế Ngày Bình Yên Coffee &amp; Kids Garden"><img src="../../thiet-ke-3d/ngay-binh-yen-coffee-kids-garden/01.jpg" alt="Phối cảnh 3D cà phê 600m² – Ngày Bình Yên Coffee &amp; Kids Garden" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 10/2025</p><h3><a href="../../thiet-ke-3d/ngay-binh-yen-coffee-kids-garden-600m2-quy-nhon/">Ngày Bình Yên Coffee &amp; Kids Garden</a></h3><p class="pj-desc">Cà phê 600m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/hen-o-day-coffee-bakery-tuy-hoa/" aria-label="Xem thiết kế Hẹn Ở Đây Coffee &amp; Bakery"><img src="../../thiet-ke-3d/hen-o-day-coffee-bakery/01.jpg" alt="Phối cảnh 3D cà phê, tiệm bánh – Hẹn Ở Đây Coffee &amp; Bakery" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 10/2025</p><h3><a href="../../thiet-ke-3d/hen-o-day-coffee-bakery-tuy-hoa/">Hẹn Ở Đây Coffee &amp; Bakery</a></h3><p class="pj-desc">Cà phê, tiệm bánh · Tuy Hòa</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/loi-xua-ca-phe-quy-nhon/" aria-label="Xem thiết kế Lối Xưa Cà Phê"><img src="../../thiet-ke-3d/loi-xua-ca-phe/01.jpg" alt="Phối cảnh 3D cà phê – Lối Xưa Cà Phê, ảnh 1" width="900" height="900" loading="lazy"><span class="cnt">2 ảnh</span></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 09/2025</p><h3><a href="../../thiet-ke-3d/loi-xua-ca-phe-quy-nhon/">Lối Xưa Cà Phê</a></h3><p class="pj-desc">Cà phê · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/tropical-coffee-shop-quy-nhon/" aria-label="Xem thiết kế Tropical Coffee Shop"><img src="../../thiet-ke-3d/tropical-coffee-shop/01.jpg" alt="Phối cảnh 3D cà phê – Tropical Coffee Shop" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 07/2025</p><h3><a href="../../thiet-ke-3d/tropical-coffee-shop-quy-nhon/">Tropical Coffee Shop</a></h3><p class="pj-desc">Cà phê · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/gio-bien-the-views-coffee-song-cau/" aria-label="Xem thiết kế Gió Biển The View’s Coffee"><img src="../../thiet-ke-3d/gio-bien-the-view-s-coffee/01.jpg" alt="Phối cảnh 3D cà phê – Gió Biển The View’s Coffee" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 07/2025</p><h3><a href="../../thiet-ke-3d/gio-bien-the-views-coffee-song-cau/">Gió Biển The View’s Coffee</a></h3><p class="pj-desc">Cà phê · Sông Cầu</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/hoshi-coffee-192m2-an-nhon/" aria-label="Xem thiết kế Hoshi Coffee"><img src="../../thiet-ke-3d/hoshi-coffee/01.jpg" alt="Phối cảnh 3D cà phê 192m² – Hoshi Coffee" width="675" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 03/2025</p><h3><a href="../../thiet-ke-3d/hoshi-coffee-192m2-an-nhon/">Hoshi Coffee</a></h3><p class="pj-desc">Cà phê 192m² · An Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/nau-coffee-180m2-krong-pa/" aria-label="Xem thiết kế Nâu Coffee"><img src="../../thiet-ke-3d/nau-coffee/01.jpg" alt="Phối cảnh 3D cà phê 180m² – Nâu Coffee" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 02/2025</p><h3><a href="../../thiet-ke-3d/nau-coffee-180m2-krong-pa/">Nâu Coffee</a></h3><p class="pj-desc">Cà phê 180m² · Krông Pa, Gia Lai</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/linh-coffee-100m2-tuy-hoa/" aria-label="Xem thiết kế Linh Coffee"><img src="../../thiet-ke-3d/linh-coffee/01.jpg" alt="Phối cảnh 3D cà phê 100m² – Linh Coffee" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 10/2024</p><h3><a href="../../thiet-ke-3d/linh-coffee-100m2-tuy-hoa/">Linh Coffee</a></h3><p class="pj-desc">Cà phê 100m² · Tuy Hòa</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/mua-reu-coffee-bistro-130m2-quy-nhon/" aria-label="Xem thiết kế Mùa Rêu Coffee &amp; Bistro"><img src="../../thiet-ke-3d/mua-reu-coffee-bistro/01.jpg" alt="Phối cảnh 3D cà phê 130m² – Mùa Rêu Coffee &amp; Bistro" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 10/2024</p><h3><a href="../../thiet-ke-3d/mua-reu-coffee-bistro-130m2-quy-nhon/">Mùa Rêu Coffee &amp; Bistro</a></h3><p class="pj-desc">Cà phê 130m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/t-tea-coffee-110m2-tuy-hoa/" aria-label="Xem thiết kế T-Tea Coffee"><img src="../../thiet-ke-3d/t-tea-coffee/01.jpg" alt="Phối cảnh 3D cà phê 110m² – T-Tea Coffee" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 09/2024</p><h3><a href="../../thiet-ke-3d/t-tea-coffee-110m2-tuy-hoa/">T-Tea Coffee</a></h3><p class="pj-desc">Cà phê 110m² · Tuy Hòa</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/aroma-coffee-135m2-tuy-phuoc/" aria-label="Xem thiết kế Aroma Coffee"><img src="../../thiet-ke-3d/aroma-coffee/01.jpg" alt="Phối cảnh 3D cà phê 135m² – Aroma Coffee" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 08/2024</p><h3><a href="../../thiet-ke-3d/aroma-coffee-135m2-tuy-phuoc/">Aroma Coffee</a></h3><p class="pj-desc">Cà phê 135m² · Tuy Phước</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/nhu-ca-phe-218m2-phu-my/" aria-label="Xem thiết kế Như Cà Phê"><img src="../../thiet-ke-3d/nhu-ca-phe/01.jpg" alt="Phối cảnh 3D cà phê 218m² – Như Cà Phê" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 08/2024</p><h3><a href="../../thiet-ke-3d/nhu-ca-phe-218m2-phu-my/">Như Cà Phê</a></h3><p class="pj-desc">Cà phê 218m² · Bình Dương, Phù Mỹ</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/roman-european-coffee-110m2-quy-nhon/" aria-label="Xem thiết kế Roman European Coffee"><img src="../../thiet-ke-3d/roman-european-coffee/01.jpg" alt="Phối cảnh 3D cà phê 110m² – Roman European Coffee" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 07/2024</p><h3><a href="../../thiet-ke-3d/roman-european-coffee-110m2-quy-nhon/">Roman European Coffee</a></h3><p class="pj-desc">Cà phê 110m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/ca-phe-tiem-nha-ong-145m2-quy-nhon/" aria-label="Xem thiết kế Cà phê Tiệm Nhà Ong"><img src="../../thiet-ke-3d/ca-phe-tiem-nha-ong/01.jpg" alt="Phối cảnh 3D cà phê 145m² – Cà phê Tiệm Nhà Ong" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 06/2024</p><h3><a href="../../thiet-ke-3d/ca-phe-tiem-nha-ong-145m2-quy-nhon/">Cà phê Tiệm Nhà Ong</a></h3><p class="pj-desc">Cà phê 145m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/ca-phe-milano-view-dong-70m2-an-nhon/" aria-label="Xem thiết kế Milano View Đồng"><img src="../../thiet-ke-3d/milano-view-dong/01.jpg" alt="Phối cảnh 3D cà phê 70m² – Milano View Đồng" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 06/2024</p><h3><a href="../../thiet-ke-3d/ca-phe-milano-view-dong-70m2-an-nhon/">Milano View Đồng</a></h3><p class="pj-desc">Cà phê 70m² · An Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/khanh-cafe-tra-sua-19m2-quy-nhon/" aria-label="Xem thiết kế Khánh Cafe &amp; Trà sữa"><img src="../../thiet-ke-3d/khanh-cafe-tra-sua/01.jpg" alt="Phối cảnh 3D cà phê, trà sữa 19m² – Khánh Cafe &amp; Trà sữa" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 06/2024</p><h3><a href="../../thiet-ke-3d/khanh-cafe-tra-sua-19m2-quy-nhon/">Khánh Cafe &amp; Trà sữa</a></h3><p class="pj-desc">Cà phê, trà sữa 19m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/nha-hang-champ-180m2-phu-cat/" aria-label="Xem thiết kế Nhà hàng Champ"><img src="../../thiet-ke-3d/nha-hang-champ/01.jpg" alt="Phối cảnh 3D nhà hàng 180m² – Nhà hàng Champ" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 06/2024</p><h3><a href="../../thiet-ke-3d/nha-hang-champ-180m2-phu-cat/">Nhà hàng Champ</a></h3><p class="pj-desc">Nhà hàng 180m² · Phù Cát</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/garden-coffee-220m2-an-nhon/" aria-label="Xem thiết kế Garden Coffee"><img src="../../thiet-ke-3d/garden-coffee/01.jpg" alt="Phối cảnh 3D cà phê 220m² – Garden Coffee" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 05/2024</p><h3><a href="../../thiet-ke-3d/garden-coffee-220m2-an-nhon/">Garden Coffee</a></h3><p class="pj-desc">Cà phê 220m² · An Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/nha-hang-pizza-ong-tay-134m2-quy-nhon/" aria-label="Xem thiết kế Nhà hàng Pizza Ông Tây"><img src="../../thiet-ke-3d/nha-hang-pizza-ong-tay/01.jpg" alt="Phối cảnh 3D nhà hàng 134m² – Nhà hàng Pizza Ông Tây" width="900" height="720" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 05/2024</p><h3><a href="../../thiet-ke-3d/nha-hang-pizza-ong-tay-134m2-quy-nhon/">Nhà hàng Pizza Ông Tây</a></h3><p class="pj-desc">Nhà hàng 134m² · Quy Nhơn</p></div></article>
+<article class="pj"><a class="pj-media" href="../../thiet-ke-3d/celia-coffee-kids-zone-300m2/" aria-label="Xem thiết kế Celia Coffee &amp; Kids Zone"><img src="../../thiet-ke-3d/celia-coffee-kids-zone/01.jpg" alt="Phối cảnh 3D cà phê 300m² – Celia Coffee &amp; Kids Zone" width="900" height="900" loading="lazy"></a>
+<div class="pj-body"><p class="pj-facts">3D · Cà phê, nhà hàng · 04/2024</p><h3><a href="../../thiet-ke-3d/celia-coffee-kids-zone-300m2/">Celia Coffee &amp; Kids Zone</a></h3><p class="pj-desc">Cà phê 300m²</p></div></article></div></div></section></div></div>
 </main>
 <footer id="lien-he">
  <div class="wrap">
@@ -315,14 +333,6 @@ footer .logo{width:170px;margin-bottom:14px}
 <script>
 {const mb=document.querySelector('.menu-btn'),menu=document.querySelector('#menu');
 mb.addEventListener('click',()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)});}
-</script>
-<script>
-{const b=[...document.querySelectorAll('.shots button,button.pj-media')],v=document.querySelector('#vw'),im=document.querySelector('#vw-img'),n=document.querySelector('#vw-n');let k=0;
-const show=j=>{k=(j+b.length)%b.length;const s=b[k].querySelector('img');im.src=s.src;im.alt=s.alt;n.textContent=(k+1)+' / '+b.length};
-b.forEach((x,i)=>x.addEventListener('click',()=>{show(i);v.showModal()}));
-document.querySelector('#vw-prev').onclick=()=>show(k-1);document.querySelector('#vw-next').onclick=()=>show(k+1);document.querySelector('#vw-x').onclick=()=>v.close();
-v.addEventListener('click',e=>{if(e.target===v)v.close()});
-v.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});}
 </script>
 </body>
 </html>
